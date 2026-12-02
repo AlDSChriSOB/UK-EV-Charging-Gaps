@@ -1,0 +1,362 @@
+area,code,country,year,devices,fast_devices,plugin_cars,devices_per_1000_cars,fast_devices_per_1000_cars,devices_per_100000_residents,device_rate_delta,screen
+Stockport,E08000007,England,2025,196,128,143233,1.37,0.89,65.97,0.37,Below median in both measures
+Peterborough,E06000031,England,2025,161,65,88922,1.81,0.73,73.95,-0.19,Below median in both measures
+Slough,E06000039,England,2025,118,33,46939,2.51,0.7,74.13,0.06,Below median in both measures
+Swindon,E06000030,England,2025,200,79,55803,3.58,1.42,84.87,0.54,Below median in both measures
+Redditch,E07000236,England,2025,29,8,4787,6.06,1.67,33.28,-1.25,Below median in both measures
+Basildon,E07000066,England,2025,54,27,7689,7.02,3.51,28.59,-7.68,Below median in both measures
+North East Derbyshire,E07000038,England,2025,20,2,2732,7.32,0.73,19.27,-5.11,Below median in both measures
+Leeds,E08000035,England,2025,679,137,78698,8.63,1.74,82.55,-0.26,Below median in both measures
+Melton,E07000133,England,2025,14,4,1585,8.83,2.52,26.7,-4.55,Below median in both measures
+Cheshire West and Chester,E06000050,England,2025,281,64,31770,8.84,2.01,77.69,-22.38,Below median in both measures
+Harrow,E09000015,England,2025,73,27,8062,9.05,3.35,27.95,-2.48,Below median in both measures
+Bury,E08000002,England,2025,70,36,6877,10.18,5.23,35.97,-2.5,Below median in both measures
+Castle Point,E07000069,England,2025,19,14,1777,10.69,7.88,21.17,8.2,Below median in both measures
+Lichfield,E07000194,England,2025,48,19,4077,11.77,4.66,44.3,-1.53,Below median in both measures
+Fenland,E07000010,England,2025,25,5,2032,12.3,2.46,24.26,-1.2,Below median in both measures
+North Kesteven,E07000139,England,2025,44,17,3534,12.45,4.81,36.76,-1.23,Below median in both measures
+Maldon,E07000074,England,2025,25,8,1870,13.37,4.28,37.01,-6.96,Below median in both measures
+East Hampshire,E07000085,England,2025,61,26,4404,13.85,5.9,47.91,-0.43,Below median in both measures
+Antrim and Newtownabbey,N09000001,Northern Ireland,2025,64,24,4619,13.86,5.2,43.79,-1.18,Below median in both measures
+Reigate and Banstead,E07000211,England,2025,91,13,6468,14.07,2.01,59.23,3.61,Below median in both measures
+Tameside,E08000008,England,2025,54,31,3799,14.21,8.16,23.2,-5.55,Below median in both measures
+Lisburn and Castlereagh,N09000007,Northern Ireland,2025,62,21,4359,14.22,4.82,41.36,2.92,Below median in both measures
+Belfast,N09000003,Northern Ireland,2025,182,36,12756,14.27,2.82,52.3,-7.06,Below median in both measures
+Ards and North Down,N09000011,Northern Ireland,2025,47,23,3283,14.32,7.01,28.62,0.02,Below median in both measures
+Rochford,E07000075,England,2025,33,16,2245,14.7,7.13,37.84,-10.16,Below median in both measures
+St Albans,E07000240,England,2025,88,29,5948,14.79,4.88,59.32,-2.32,Below median in both measures
+Halton,E06000006,England,2025,66,8,4230,15.6,1.89,51.18,-5.77,Below median in both measures
+Southend-on-Sea,E06000033,England,2025,45,22,2855,15.76,7.71,24.87,-10.89,Below median in both measures
+East Renfrewshire,S12000011,Scotland,2025,50,19,3162,15.81,6.01,51.46,-3.56,Below median in both measures
+Hillingdon,E09000017,England,2025,225,85,14020,16.05,6.06,72.42,4.02,Below median in both measures
+East Dunbartonshire,S12000045,Scotland,2025,55,23,3337,16.48,6.89,50.47,-0.26,Below median in both measures
+Havant,E07000090,England,2025,48,26,2863,16.77,9.08,38.44,-8.31,Below median in both measures
+Rother,E07000064,England,2025,38,17,2264,16.78,7.51,40.36,-4.92,Below median in both measures
+West Lindsey,E07000142,England,2025,46,23,2711,16.97,8.48,47.51,-4.98,Below median in both measures
+Fareham,E07000087,England,2025,58,19,3374,17.19,5.63,50.63,3.7,Below median in both measures
+South Holland,E07000140,England,2025,41,11,2340,17.52,4.7,42.28,-10.04,Below median in both measures
+Tandridge,E07000215,England,2025,54,14,3062,17.64,4.57,60.87,0.28,Below median in both measures
+Chelmsford,E07000070,England,2025,93,46,5187,17.93,8.87,50.73,-0.35,Below median in both measures
+Nuneaton and Bedworth,E07000219,England,2025,51,26,2830,18.02,9.19,37.64,-1.94,Below median in both measures
+Kirklees,E08000034,England,2025,170,69,9347,18.19,7.38,38.85,-3.71,Below median in both measures
+Rushcliffe,E07000176,England,2025,90,52,4764,18.89,10.92,74.02,-9.6,Below median in both measures
+Pendle,E07000122,England,2025,27,13,1419,19.03,9.16,28.09,-1.59,Below median in both measures
+Buckinghamshire,E06000060,England,2025,406,79,21321,19.04,3.71,72.45,-2.62,Below median in both measures
+Brentwood,E07000068,England,2025,49,20,2540,19.29,7.87,63.36,-0.68,Below median in both measures
+Derry City and Strabane,N09000005,Northern Ireland,2025,31,8,1606,19.3,4.98,20.55,-15.57,Below median in both measures
+Amber Valley,E07000032,England,2025,68,27,3512,19.36,7.69,53.57,-5.37,Below median in both measures
+Sefton,E08000014,England,2025,112,58,5640,19.86,10.28,39.85,2.21,Below median in both measures
+North Hertfordshire,E07000099,England,2025,87,43,4320,20.14,9.95,64.85,2.83,Below median in both measures
+Tamworth,E07000199,England,2025,38,20,1870,20.32,10.7,47.72,3.98,Below median in both measures
+South Oxfordshire,E07000179,England,2025,117,31,5699,20.53,5.44,77.06,-2.44,Below median in both measures
+Harlow,E07000073,England,2025,39,7,1892,20.61,3.7,41.31,-11.06,Below median in both measures
+Maidstone,E07000110,England,2025,101,53,4858,20.79,10.91,55.98,0.41,Below median in both measures
+Sevenoaks,E07000111,England,2025,98,21,4642,21.11,4.52,80.92,-0.68,Below median in both measures
+Cheshire East,E06000049,England,2025,327,111,15339,21.32,7.24,80.44,2.0,Below median in both measures
+Wyre Forest,E07000239,England,2025,48,21,2249,21.34,9.34,46.91,-6.22,Below median in both measures
+Bromley,E09000006,England,2025,200,62,9353,21.38,6.63,60.68,-6.72,Below median in both measures
+Wirral,E08000015,England,2025,142,31,6588,21.55,4.71,44.04,-5.76,Below median in both measures
+Gedling,E07000173,England,2025,66,16,3054,21.61,5.24,56.06,-20.1,Below median in both measures
+Walsall,E08000030,England,2025,103,39,4751,21.68,8.21,36.0,-3.0,Below median in both measures
+Knowsley,E08000011,England,2025,72,51,3319,21.69,15.37,45.83,1.01,Below median in both measures
+Wolverhampton,E08000031,England,2025,93,34,4288,21.69,7.93,34.75,-9.84,Below median in both measures
+North Northamptonshire (from April 2021),E06000061,England,2025,305,88,13902,21.94,6.33,83.93,-3.97,Below median in both measures
+Hinckley and Bosworth,E07000132,England,2025,73,16,3298,22.13,4.85,63.87,-16.81,Below median in both measures
+Epping Forest,E07000072,England,2025,100,53,4488,22.28,11.81,74.08,0.96,Below median in both measures
+Neath Port Talbot,W06000012,Wales,2025,51,11,2289,22.28,4.81,35.88,-4.56,Below median in both measures
+Bolton,E08000001,England,2025,129,71,5786,22.3,12.27,43.16,-1.29,Below median in both measures
+Doncaster,E08000017,England,2025,210,77,9395,22.35,8.2,67.52,-1.15,Below median in both measures
+Erewash,E07000036,England,2025,57,33,2526,22.57,13.06,50.41,0.35,Below median in both measures
+Waverley,E07000216,England,2025,115,16,5079,22.64,3.15,88.42,-2.24,Below median in both measures
+South Derbyshire,E07000039,England,2025,81,13,3557,22.77,3.65,72.89,-4.04,Below median in both measures
+Ashfield,E07000170,England,2025,61,25,2676,22.8,9.34,47.96,-27.0,Below median in both measures
+Derby,E06000015,England,2025,202,102,8853,22.82,11.52,76.66,-8.93,Below median in both measures
+North Tyneside,E08000022,England,2025,96,28,4188,22.92,6.69,45.61,-5.68,Below median in both measures
+Tunbridge Wells,E07000116,England,2025,83,28,3611,22.99,7.75,71.53,7.59,Below median in both measures
+West Lothian,S12000040,Scotland,2025,116,51,5024,23.09,10.15,63.83,-7.1,Below median in both measures
+Telford and Wrekin,E06000020,England,2025,111,56,4755,23.34,11.78,58.77,-4.93,Below median in both measures
+"Armagh City, Banbridge and Craigavon",N09000002,Northern Ireland,2025,69,21,2934,23.52,7.16,31.33,-0.35,Below median in both measures
+Test Valley,E07000093,England,2025,101,38,4286,23.57,8.87,76.01,-3.81,Below median in both measures
+Blackburn with Darwen,E06000008,England,2025,67,30,2829,23.68,10.6,43.01,-5.54,Below median in both measures
+Mansfield,E07000174,England,2025,57,33,2400,23.75,13.75,51.3,-6.68,Below median in both measures
+St. Helens,E08000013,England,2025,89,51,3743,23.78,13.63,48.18,5.35,Below median in both measures
+Colchester,E07000071,England,2025,106,52,4443,23.86,11.7,54.53,-6.0,Below median in both measures
+East Cambridgeshire,E07000009,England,2025,67,7,2789,24.02,2.51,74.95,-0.6,Below median in both measures
+Bath and North East Somerset,E06000022,England,2025,121,23,4967,24.36,4.63,61.86,-1.26,Below median in both measures
+Rochdale,E08000005,England,2025,104,67,4235,24.56,15.82,45.82,-5.93,Below median in both measures
+North Somerset,E06000024,England,2025,163,48,6634,24.57,7.24,74.38,-0.37,Below median in both measures
+Havering,E09000016,England,2025,162,62,6579,24.62,9.42,61.2,4.97,Below median in both measures
+"Newry, Mourne and Down",N09000010,Northern Ireland,2025,58,12,2297,25.25,5.22,31.76,-4.74,Below median in both measures
+Mid and East Antrim,N09000008,Northern Ireland,2025,51,19,2016,25.3,9.42,36.64,-0.88,Below median in both measures
+"Bristol, City of",E06000023,England,2025,187,84,7283,25.68,11.53,39.04,-4.41,Below median in both measures
+Gravesham,E07000109,England,2025,68,16,2624,25.91,6.1,63.57,-10.27,Below median in both measures
+Preston,E07000123,England,2025,83,42,3179,26.11,13.21,54.76,-11.38,Below median in both measures
+Staffordshire Moorlands,E07000198,England,2025,55,4,2089,26.33,1.91,57.35,9.55,Below median in both measures
+Stafford,E07000197,England,2025,112,74,4251,26.35,17.41,80.77,-14.47,Below median in both measures
+Thanet,E07000114,England,2025,63,21,2373,26.55,8.85,44.78,-7.78,Below median in both measures
+South Kesteven,E07000141,England,2025,107,57,4028,26.56,14.15,74.18,-13.86,Below median in both measures
+Hastings,E07000062,England,2025,33,12,1221,27.03,9.83,36.41,-22.47,Below median in both measures
+Hyndburn,E07000120,England,2025,37,18,1357,27.27,13.26,44.46,-10.19,Below median in both measures
+Epsom and Ewell,E07000208,England,2025,73,7,2668,27.36,2.62,89.92,14.21,Below median in both measures
+North West Leicestershire,E07000134,England,2025,99,23,3549,27.9,6.48,91.95,3.42,Below median in both measures
+Malvern Hills,E07000235,England,2025,69,7,2470,27.94,2.83,85.16,13.05,Below median in both measures
+East Riding of Yorkshire,E06000011,England,2025,251,39,8947,28.05,4.36,72.48,-5.69,Below median in both measures
+Charnwood,E07000130,England,2025,134,35,4760,28.15,7.35,72.53,-0.74,Below median in both measures
+Oldham,E08000004,England,2025,117,66,4098,28.55,16.11,47.97,-14.52,Below median in both measures
+Wigan,E08000010,England,2025,193,67,6732,28.67,9.95,57.77,-3.04,Below median in both measures
+Sandwell,E08000028,England,2025,138,75,4809,28.7,15.6,40.09,-7.47,Below median in both measures
+Braintree,E07000067,England,2025,107,47,3722,28.75,12.63,67.86,-19.23,Below median in both measures
+North East Lincolnshire,E06000012,England,2025,77,35,2670,28.84,13.11,48.81,-15.69,Below median in both measures
+West Lancashire,E07000127,England,2025,104,26,3564,29.18,7.3,87.13,-14.14,Below median in both measures
+Tendring,E07000076,England,2025,80,45,2725,29.36,16.51,52.82,9.45,Below median in both measures
+"Bournemouth, Christchurch and Poole",E06000058,England,2025,248,97,8282,29.94,11.71,61.71,-7.21,Below median in both measures
+Broxtowe,E07000172,England,2025,80,45,2662,30.05,16.9,71.36,-3.79,Below median in both measures
+Basingstoke and Deane,E07000084,England,2025,166,50,5506,30.15,9.08,88.38,0.31,Below median in both measures
+Wakefield,E08000036,England,2025,232,163,7688,30.18,21.2,64.85,-7.59,Below median in both measures
+Eastleigh,E07000086,England,2025,127,23,4199,30.25,5.48,91.41,-4.37,Below median in both measures
+Calderdale,E08000033,England,2025,133,62,4378,30.38,14.16,64.03,-2.73,Below median in both measures
+Luton,E06000032,England,2025,120,47,3909,30.7,12.02,52.87,-4.77,Below median in both measures
+Medway,E06000035,England,2025,181,66,5893,30.71,11.2,64.03,-16.64,Below median in both measures
+Barnsley,E08000016,England,2025,162,42,5263,30.78,7.98,65.72,-2.05,Below median in both measures
+South Staffordshire,E07000196,England,2025,96,65,3084,31.13,21.08,86.08,-18.75,Below median in both measures
+Broadland,E07000144,England,2025,111,43,3528,31.46,12.19,82.92,-6.44,Below median in both measures
+Fylde,E07000119,England,2025,73,39,2314,31.55,16.85,87.94,1.67,Below median in both measures
+West Northamptonshire (from April 2021),E06000062,England,2025,375,125,11762,31.88,10.63,87.41,-9.0,Below median in both measures
+Bradford,E08000032,England,2025,313,117,9727,32.18,12.03,56.64,2.32,Below median in both measures
+Cannock Chase,E07000192,England,2025,80,56,2463,32.48,22.74,79.1,-2.43,Below median in both measures
+Sheffield,E08000019,England,2025,403,133,12392,32.52,10.73,71.17,3.59,Below median in both measures
+High Peak,E07000037,England,2025,71,21,2169,32.73,9.68,77.93,-4.55,Below median in both measures
+Canterbury,E07000106,England,2025,120,23,3658,32.8,6.29,76.17,-3.55,Below median in both measures
+Barking and Dagenham,E09000002,England,2025,165,19,5026,32.83,3.78,75.0,-1.57,Below median in both measures
+Mid Devon,E07000042,England,2025,58,27,1764,32.88,15.31,69.22,-8.08,Below median in both measures
+"Herefordshire, County of",E06000019,England,2025,153,21,4644,32.95,4.52,81.07,-0.43,Below median in both measures
+Oadby and Wigston,E07000135,England,2025,47,8,1419,33.12,5.64,80.56,-11.3,Below median in both measures
+Fife,S12000047,Scotland,2025,272,77,8136,33.43,9.46,73.25,-9.85,Below median in both measures
+Aberdeenshire,S12000034,Scotland,2025,232,53,6906,33.59,7.67,87.96,-6.69,Below median in both measures
+Breckland,E07000143,England,2025,107,33,3184,33.61,10.36,74.58,-13.37,Below median in both measures
+North Lincolnshire,E06000013,England,2025,126,25,3748,33.62,6.67,74.1,-0.56,Below median in both measures
+Ashford,E07000105,England,2025,122,25,3610,33.8,6.93,89.96,-3.88,Below median in both measures
+Mid Ulster,N09000009,Northern Ireland,2025,51,20,1505,33.89,13.29,33.77,0.86,Below median in both measures
+Hartlepool,E06000001,England,2025,49,14,1433,34.19,9.77,52.2,-1.49,Below median in both measures
+Rotherham,E08000018,England,2025,200,77,5832,34.29,13.2,74.53,-10.69,Below median in both measures
+York [Note 13],E06000014,England,2025,159,50,4514,35.22,11.08,77.73,-14.01,Below median in both measures
+Spelthorne,E07000213,England,2025,96,14,2721,35.28,5.15,92.71,5.6,Below median in both measures
+East Staffordshire,E07000193,England,2025,116,49,3241,35.79,15.12,92.24,-11.54,Below median in both measures
+Leicester,E06000016,England,2025,206,72,5659,36.4,12.72,55.17,13.22,Below median in both measures
+Windsor and Maidenhead,E06000040,England,2025,149,11,153403,0.97,0.07,96.29,-1.12,
+South Gloucestershire,E06000025,England,2025,292,143,58040,5.03,2.46,99.06,-1.09,
+Milton Keynes,E06000042,England,2025,879,237,103994,8.45,2.28,300.84,-2.07,
+Rushmoor,E07000092,England,2025,122,20,12923,9.44,1.55,120.72,2.32,
+Renfrewshire,S12000038,Scotland,2025,242,87,22096,10.95,3.94,131.28,0.77,
+Wiltshire,E06000054,England,2025,491,183,42880,11.45,4.27,95.18,-0.88,
+Portsmouth,E06000044,England,2025,255,29,21356,11.94,1.36,122.35,3.84,
+Stirling,S12000030,Scotland,2025,245,57,15566,15.74,3.66,264.78,-1.14,
+Harborough,E07000131,England,2025,102,19,6318,16.14,3.01,101.51,-4.3,
+Uttlesford,E07000077,England,2025,87,54,4295,20.26,12.57,93.97,-6.54,
+Elmbridge,E07000207,England,2025,152,61,6862,22.15,8.89,108.55,2.81,
+Huntingdonshire,E07000011,England,2025,176,97,7734,22.76,12.54,95.63,1.54,
+Bracknell Forest,E06000036,England,2025,125,29,5210,23.99,5.57,98.52,-5.0,
+Chesterfield,E07000034,England,2025,117,51,4226,27.69,12.07,112.38,-7.24,
+Guildford,E07000209,England,2025,146,36,5209,28.03,6.91,100.22,-2.73,
+Ribble Valley,E07000124,England,2025,61,4,2122,28.75,1.89,96.66,-1.22,
+Rutland,E06000017,England,2025,39,5,1318,29.59,3.79,94.77,-3.87,
+Three Rivers,E07000102,England,2025,109,13,3633,30.0,3.58,115.81,11.31,
+East Hertfordshire,E07000242,England,2025,150,16,4992,30.05,3.21,98.92,0.84,
+Tewkesbury,E07000083,England,2025,96,17,3141,30.56,5.41,98.97,8.0,
+Wealden,E07000065,England,2025,152,21,4949,30.71,4.24,93.24,-6.54,
+Hart,E07000089,England,2025,135,63,4341,31.1,14.51,133.78,-11.04,
+Surrey Heath,E07000214,England,2025,106,19,3404,31.14,5.58,116.18,2.48,
+Hertsmere,E07000098,England,2025,140,86,4373,32.01,19.67,129.5,3.73,
+Wychavon,E07000238,England,2025,139,43,4207,33.04,10.22,103.32,-2.99,
+Tonbridge and Malling,E07000115,England,2025,146,28,4377,33.36,6.4,109.23,7.96,
+Blaby,E07000129,England,2025,119,62,3517,33.84,17.63,114.22,-6.86,
+Chorley,E07000118,England,2025,112,88,3263,34.32,26.97,94.42,-4.86,
+Bedford,E06000055,England,2025,202,63,5826,34.67,10.81,107.75,-17.55,
+Solihull,E08000029,England,2025,434,88,12515,34.68,7.03,199.38,-2.54,
+Bromsgrove,E07000234,England,2025,135,102,3844,35.12,26.53,134.9,-7.49,
+New Forest,E07000091,England,2025,177,45,4974,35.59,9.05,100.6,1.07,
+Dacorum,E07000096,England,2025,171,54,4774,35.82,11.31,109.53,2.55,
+Stratford-on-Avon,E07000221,England,2025,196,69,5440,36.03,12.68,141.43,-7.15,
+Cherwell,E07000177,England,2025,263,105,7241,36.32,14.5,160.21,-7.75,
+Bridgend,W06000013,Wales,2025,166,48,4542,36.55,10.57,113.59,-12.22,
+Chichester,E07000225,England,2025,133,20,3616,36.78,5.53,105.47,3.52,
+South Cambridgeshire,E07000012,England,2025,254,80,6873,36.96,11.64,153.35,6.9,
+Salford,E08000006,England,2025,171,27,4622,37.0,5.84,61.5,-14.99,
+East Suffolk,E07000244,England,2025,211,68,5677,37.17,11.98,85.4,-4.28,
+Stockton-on-Tees,E06000004,England,2025,155,49,4170,37.17,11.75,77.51,-9.86,
+Swansea,W06000011,Wales,2025,247,79,6639,37.2,11.9,102.37,-7.5,
+Broxbourne,E07000095,England,2025,88,33,2364,37.23,13.96,88.8,-3.51,
+Warrington,E06000007,England,2025,235,68,6293,37.34,10.81,111.07,0.08,
+Vale of White Horse,E07000180,England,2025,197,30,5238,37.61,5.73,138.62,-5.21,
+Flintshire,W06000005,Wales,2025,119,41,3113,38.23,13.17,76.62,-24.11,
+Causeway Coast and Glens,N09000004,Northern Ireland,2025,61,15,1591,38.34,9.43,43.17,-14.85,
+Dudley,E08000027,England,2025,246,105,6416,38.34,16.37,75.7,-4.45,
+Southampton,E06000045,England,2025,126,25,3281,38.4,7.62,49.86,5.04,
+Falkirk,S12000014,Scotland,2025,146,31,3774,38.69,8.21,92.14,-10.76,
+Stoke-on-Trent,E06000021,England,2025,158,75,4079,38.73,18.39,60.78,-7.54,
+Swale,E07000113,England,2025,121,49,3117,38.82,15.72,78.26,0.09,
+Central Bedfordshire,E06000056,England,2025,389,128,9994,38.92,12.81,129.02,-1.77,
+Rugby,E07000220,England,2025,140,73,3595,38.94,20.31,120.24,-18.16,
+Cardiff,W06000015,Wales,2025,251,77,6433,39.02,11.97,67.46,-10.92,
+Wyre,E07000128,England,2025,107,48,2732,39.17,17.57,93.2,-8.11,
+South Ribble,E07000126,England,2025,120,65,3017,39.77,21.54,106.98,-16.96,
+Bexley,E09000004,England,2025,220,51,5531,39.78,9.22,88.77,-4.51,
+Mid Suffolk,E07000203,England,2025,135,20,3384,39.89,5.91,127.69,-3.01,
+Thurrock,E06000034,England,2025,169,71,4208,40.16,16.87,95.55,-9.37,
+Caerphilly,W06000018,Wales,2025,110,16,2728,40.32,5.87,62.45,-9.88,
+Sutton,E09000029,England,2025,206,47,5108,40.33,9.2,98.07,-14.23,
+Trafford,E08000009,England,2025,264,145,6502,40.6,22.3,111.72,-4.26,
+Torbay,E06000027,England,2025,85,25,2088,40.71,11.97,60.94,13.79,
+South Norfolk,E07000149,England,2025,164,19,3987,41.13,4.77,113.42,10.3,
+Eastbourne,E07000061,England,2025,76,19,1844,41.21,10.3,74.33,-9.77,
+North Lanarkshire,S12000050,Scotland,2025,299,141,7183,41.63,19.63,87.7,-18.38,
+Derbyshire Dales,E07000035,England,2025,91,17,2182,41.7,7.79,126.83,-0.87,
+Mole Valley,E07000210,England,2025,176,23,4187,42.03,5.49,200.53,3.52,
+Warwick,E07000222,England,2025,207,37,4894,42.3,7.56,136.94,-5.09,
+Enfield,E09000010,England,2025,289,74,6802,42.49,10.88,88.32,-4.56,
+South Hams,E07000044,England,2025,102,13,2394,42.61,5.43,113.57,-11.4,
+Somerset (from April 2023),E06000066,England,2025,533,138,12484,42.69,11.05,92.4,-10.57,
+South Lanarkshire,S12000029,Scotland,2025,360,137,8432,42.69,16.25,109.95,-14.7,
+Wokingham,E06000041,England,2025,316,50,7394,42.74,6.76,174.62,6.49,
+Torridge,E07000046,England,2025,54,3,1262,42.79,2.38,78.68,-10.4,
+Redcar and Cleveland,E06000003,England,2025,84,19,1945,43.19,9.77,61.24,-11.84,
+Bassetlaw,E07000171,England,2025,138,68,3179,43.41,21.39,114.99,-0.8,
+Moray,S12000020,Scotland,2025,81,15,1858,43.6,8.07,85.91,-17.49,
+Winchester,E07000094,England,2025,219,83,4958,44.17,16.74,168.11,-3.31,
+East Lindsey,E07000137,England,2025,131,18,2954,44.35,6.09,90.71,-1.31,
+Horsham,E07000227,England,2025,217,16,4869,44.57,3.29,145.94,16.01,
+West Oxfordshire,E07000181,England,2025,171,20,3813,44.85,5.25,146.24,0.11,
+Boston,E07000136,England,2025,57,31,1269,44.92,24.43,80.5,-8.04,
+Newark and Sherwood,E07000175,England,2025,168,65,3712,45.26,17.51,134.3,-10.67,
+King's Lynn and West Norfolk,E07000146,England,2025,149,49,3278,45.45,14.95,95.67,-10.28,
+North Yorkshire (from April 2023),E06000065,England,2025,905,204,19802,45.7,10.3,145.15,-7.67,
+Teignbridge,E07000045,England,2025,141,34,3074,45.87,11.06,103.71,-2.67,
+Angus,S12000041,Scotland,2025,112,39,2432,46.05,16.04,97.68,-13.38,
+Mid Sussex,E07000228,England,2025,236,43,5074,46.51,8.47,152.33,2.11,
+Dartford,E07000107,England,2025,168,64,3598,46.69,17.79,141.39,2.09,
+Redbridge,E09000026,England,2025,372,39,7906,47.05,4.93,119.65,-7.75,
+Greenwich,E09000011,England,2025,229,72,4834,47.37,14.89,78.67,-20.53,
+Bolsover,E07000033,England,2025,98,33,2061,47.55,16.01,120.17,-6.52,
+County Durham,E06000047,England,2025,482,134,10134,47.56,13.22,91.27,-6.01,
+Dorset,E06000059,England,2025,447,124,9267,48.24,13.38,116.63,8.89,
+Exeter,E07000041,England,2025,254,104,5214,48.71,19.95,188.23,-3.74,
+Middlesbrough,E06000002,England,2025,94,27,1917,49.03,14.08,63.39,-10.1,
+Gloucester,E07000081,England,2025,125,21,2527,49.47,8.31,93.62,-10.7,
+Darlington,E06000005,England,2025,113,13,2282,49.52,5.7,103.23,-17.85,
+Croydon,E09000008,England,2025,439,65,8782,49.99,7.4,111.93,-5.94,
+Lewes,E07000063,England,2025,122,9,2407,50.69,3.74,121.18,-25.12,
+Clackmannanshire,S12000005,Scotland,2025,53,5,1039,51.01,4.81,102.42,-13.96,
+Newcastle-under-Lyme,E07000195,England,2025,143,50,2764,51.74,18.09,114.13,9.98,
+Wrexham,W06000006,Wales,2025,119,29,2299,51.76,12.61,87.89,-1.38,
+Gosport,E07000088,England,2025,63,29,1217,51.77,23.83,76.56,6.09,
+"Kingston upon Hull, City of",E06000010,England,2025,175,55,3292,53.16,16.71,65.09,-12.73,
+Woking,E07000217,England,2025,172,5,3226,53.32,1.55,165.1,-24.13,
+Burnley,E07000117,England,2025,73,26,1366,53.44,19.03,76.4,-10.25,
+Blackpool,E06000009,England,2025,99,22,1838,53.86,11.97,69.93,-12.7,
+South Tyneside,E08000023,England,2025,132,11,2432,54.28,4.52,88.79,18.94,
+The Vale of Glamorgan,W06000014,Wales,2025,179,29,3293,54.36,8.81,134.09,-14.19,
+East Devon,E07000040,England,2025,202,69,3685,54.82,18.72,130.74,-8.33,
+Newcastle upon Tyne,E08000021,England,2025,277,45,5017,55.21,8.97,90.06,-32.45,
+Midlothian,S12000019,Scotland,2025,138,27,2497,55.27,10.81,142.22,-0.69,
+Isle of Wight,E06000046,England,2025,136,21,2436,55.83,8.62,96.6,3.37,
+West Berkshire,E06000037,England,2025,326,125,5825,55.97,21.46,200.97,-6.15,
+Dover,E07000108,England,2025,125,50,2232,56.0,22.4,106.41,-13.81,
+Babergh,E07000200,England,2025,134,29,2375,56.42,12.21,142.13,-22.65,
+Shropshire,E06000051,England,2025,446,68,7846,56.84,8.67,136.32,-12.42,
+Runnymede,E07000212,England,2025,160,14,2775,57.66,5.05,180.74,14.47,
+Rossendale,E07000125,England,2025,92,19,1573,58.49,12.08,129.27,-13.67,
+Stroud,E07000082,England,2025,239,113,4045,59.09,27.94,193.99,-13.24,
+Adur,E07000223,England,2025,72,18,1212,59.41,14.85,111.3,-3.9,
+Denbighshire,W06000004,Wales,2025,114,35,1915,59.53,18.28,118.06,-34.32,
+Conwy,W06000003,Wales,2025,127,7,2066,61.47,3.39,111.12,-23.62,
+Lewisham,E09000023,England,2025,258,51,4177,61.77,12.21,86.39,-8.02,
+West Devon,E07000047,England,2025,76,33,1223,62.14,26.98,130.61,4.12,
+Scottish Borders,S12000026,Scotland,2025,156,36,2505,62.28,14.37,133.54,7.26,
+North Warwickshire,E07000218,England,2025,112,21,1798,62.29,11.68,169.84,8.24,
+South Ayrshire,S12000028,Scotland,2025,162,40,2593,62.48,15.43,145.21,0.62,
+Fermanagh and Omagh,N09000006,Northern Ireland,2025,62,8,987,62.82,8.11,52.99,-25.29,
+North Ayrshire,S12000021,Scotland,2025,161,46,2559,62.92,17.98,120.61,-12.81,
+Aberdeen City,S12000033,Scotland,2025,280,96,4441,63.05,21.62,124.89,-5.8,
+Monmouthshire,W06000021,Wales,2025,171,33,2706,63.19,12.2,182.14,-3.83,
+Haringey,E09000014,England,2025,317,35,4971,63.77,7.04,121.08,-8.98,
+East Ayrshire,S12000008,Scotland,2025,159,37,2461,64.61,15.03,132.07,-21.93,
+Stevenage,E07000243,England,2025,106,49,1638,64.71,29.91,118.12,-18.7,
+Ealing,E09000009,England,2025,751,60,11595,64.77,5.17,203.01,-5.17,
+Arun,E07000224,England,2025,231,23,3547,65.13,6.48,138.85,15.82,
+Westminster,E09000033,England,2025,2783,71,42515,65.46,1.67,1316.68,-34.05,
+City of Edinburgh,S12000036,Scotland,2025,702,137,10647,65.93,12.87,136.31,1.69,
+Torfaen,W06000020,Wales,2025,105,17,1584,66.29,10.73,113.07,0.08,
+West Suffolk,E07000245,England,2025,267,65,4027,66.3,16.14,146.52,-17.26,
+Manchester,E08000003,England,2025,549,130,8251,66.54,15.76,96.49,-1.57,
+Newham,E09000025,England,2025,359,25,5376,66.78,4.65,100.1,-6.69,
+Lancaster,E07000121,England,2025,168,43,2510,66.93,17.13,116.31,-26.53,
+North Norfolk,E07000147,England,2025,142,6,2066,68.73,2.9,137.56,2.28,
+Orkney Islands,S12000023,Scotland,2025,44,11,639,68.86,17.21,199.82,-36.4,
+Rhondda Cynon Taf,W06000016,Wales,2025,239,37,3464,69.0,10.68,99.99,-20.45,
+Sunderland,E08000024,England,2025,315,78,4554,69.17,17.13,113.57,-48.5,
+Cumberland (from April 2023),E06000063,England,2025,327,107,4719,69.29,22.67,118.74,-22.87,
+Nottingham,E06000018,England,2025,318,115,4515,70.43,25.47,96.8,-23.55,
+Cotswold,E07000079,England,2025,230,20,3243,70.92,6.17,251.89,11.74,
+North Devon,E07000043,England,2025,139,41,1919,72.43,21.37,138.3,1.59,
+Oxford,E07000178,England,2025,198,39,2727,72.61,14.3,121.28,-5.09,
+Perth & Kinross,S12000048,Scotland,2025,305,87,4194,72.72,20.74,201.83,-8.39,
+Forest of Dean,E07000080,England,2025,152,23,2084,72.94,11.04,172.85,19.32,
+Great Yarmouth,E07000145,England,2025,101,28,1364,74.05,20.53,101.14,-28.08,
+Carmarthenshire,W06000010,Wales,2025,255,98,3390,75.22,28.91,134.84,-9.2,
+Northumberland,E06000057,England,2025,611,137,7965,76.71,17.2,188.37,-15.66,
+Birmingham,E08000025,England,2025,1255,238,16123,77.84,14.76,108.41,22.13,
+Worcester,E07000237,England,2025,166,41,2111,78.64,19.42,159.43,31.15,
+Barnet,E09000003,England,2025,1036,90,13082,79.19,6.88,266.25,35.47,
+Ipswich,E07000202,England,2025,168,34,2120,79.25,16.04,120.65,2.18,
+Liverpool,E08000012,England,2025,572,54,7199,79.46,7.5,115.14,-47.62,
+Merthyr Tydfil,W06000024,Wales,2025,58,6,728,79.67,8.24,98.5,-27.39,
+Kingston upon Thames,E09000021,England,2025,397,45,4948,80.23,9.09,235.89,-13.83,
+West Dunbartonshire,S12000039,Scotland,2025,119,36,1477,80.57,24.37,134.81,7.62,
+Cornwall,E06000052,England,2025,883,164,10751,82.13,15.25,153.45,-13.82,
+Cheltenham,E07000078,England,2025,242,27,2932,82.54,9.21,202.62,-1.56,
+Hounslow,E09000018,England,2025,608,100,7310,83.17,13.68,209.3,-10.68,
+Glasgow City,S12000049,Scotland,2025,822,240,9827,83.65,24.42,131.98,-14.38,
+Powys,W06000023,Wales,2025,205,28,2410,85.06,11.62,153.11,0.64,
+Folkestone and Hythe,E07000112,England,2025,189,47,2182,86.62,21.54,171.45,-12.66,
+Gateshead,E08000037,England,2025,290,101,3279,88.44,30.8,146.67,-4.2,
+Welwyn Hatfield,E07000241,England,2025,310,29,3450,89.86,8.41,257.88,-11.54,
+City of London,E09000001,England,2025,95,7,1055,90.05,6.64,875.82,-42.75,
+Newport,W06000022,Wales,2025,291,65,3189,91.25,20.38,180.18,9.05,
+Lincoln,E07000138,England,2025,136,36,1473,92.33,24.44,132.62,-51.93,
+Inverclyde,S12000018,Scotland,2025,118,55,1268,93.06,43.38,150.63,-11.35,
+Isle of Anglesey,W06000001,Wales,2025,108,23,1134,95.24,20.28,156.41,-14.95,
+Norwich,E07000148,England,2025,187,37,1884,99.26,19.64,129.39,15.75,
+Crawley,E07000226,England,2025,231,58,2310,100.0,25.11,193.29,17.32,
+Highland,S12000017,Scotland,2025,457,133,4489,101.8,29.63,193.88,-31.74,
+Reading,E06000038,England,2025,317,32,3108,101.99,10.3,181.33,-41.31,
+Worthing,E07000229,England,2025,212,15,2017,105.11,7.44,189.21,6.66,
+Shetland Islands,S12000027,Scotland,2025,38,9,345,110.14,26.09,165.07,-31.12,
+Plymouth,E06000026,England,2025,365,110,3230,113.0,34.06,136.77,-11.41,
+Brent,E09000005,England,2025,1157,26,10116,114.37,2.57,339.08,-29.62,
+Argyll & Bute,S12000035,Scotland,2025,188,35,1603,117.28,21.83,213.83,-6.42,
+Camden,E09000007,England,2025,656,11,5474,119.84,2.01,300.85,-11.6,
+Dundee City,S12000042,Scotland,2025,323,103,2658,121.52,38.75,217.73,-3.74,
+Blaenau Gwent,W06000019,Wales,2025,92,13,727,126.55,17.88,137.28,-71.67,
+Brighton and Hove,E06000043,England,2025,575,22,4478,128.41,4.91,206.86,-15.7,
+Cambridge,E07000008,England,2025,334,46,2572,129.86,17.88,227.22,11.75,
+Pembrokeshire,W06000009,Wales,2025,276,40,2084,132.44,19.19,221.92,-23.46,
+Westmorland and Furness (from April 2023),E06000064,England,2025,579,103,4364,132.68,23.6,254.35,-14.59,
+East Lothian,S12000010,Scotland,2025,437,37,3089,141.47,11.98,388.62,17.2,
+Lambeth,E09000022,England,2025,668,37,4335,154.09,8.54,210.85,10.19,
+Ceredigion,W06000008,Wales,2025,179,37,1161,154.18,31.87,249.97,-3.96,
+Merton,E09000024,England,2025,869,26,5625,154.49,4.62,404.73,-19.27,
+Dumfries & Galloway,S12000006,Scotland,2025,425,98,2466,172.34,39.74,291.56,-35.2,
+Richmond upon Thames,E09000027,England,2025,1213,24,6744,179.86,3.56,622.39,-23.65,
+Na h-Eileanan Siar,S12000013,Scotland,2025,58,19,315,184.13,60.32,222.05,-85.78,
+Kensington and Chelsea,E09000020,England,2025,921,1,4926,186.97,0.2,630.16,-13.12,
+Watford,E07000103,England,2025,541,40,2725,198.53,14.68,525.08,-20.2,
+Islington,E09000019,England,2025,669,27,3202,208.93,8.43,303.58,3.15,
+Gwynedd,W06000002,Wales,2025,351,29,1617,217.07,17.93,298.49,43.16,
+Wandsworth,E09000032,England,2025,1714,40,6707,255.55,5.96,520.92,-38.48,
+Hammersmith and Fulham,E09000013,England,2025,2662,58,9191,289.63,6.31,1437.07,-43.95,
+Waltham Forest,E09000031,England,2025,1426,42,4459,319.8,9.42,516.88,83.87,
+Isles of Scilly,E06000053,England,2025,8,0,22,363.64,0.0,350.72,363.64,
+Coventry,E08000026,England,2025,2544,92,6440,395.03,14.29,715.41,-113.55,
+Southwark,E09000028,England,2025,1854,30,4417,419.74,6.79,594.4,-92.21,
+Hackney,E09000012,England,2025,1424,20,3058,465.66,6.54,544.57,134.24,
+Tower Hamlets,E09000030,England,2025,2251,33,4758,473.1,6.94,690.94,367.29,

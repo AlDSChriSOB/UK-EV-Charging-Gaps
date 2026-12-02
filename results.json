@@ -1,0 +1,20 @@
+{
+  "matched_2025": 361,
+  "matched_2024": 361,
+  "common_panel": 361,
+  "unmatched_active_codes": {
+    "2024": [],
+    "2025": []
+  },
+  "median_devices_per_1000_cars": 36.78,
+  "median_devices_per_100000_residents": 93.2,
+  "screened_under_both": 144,
+  "country_weighted_2025": {
+    "England": 34.02,
+    "Wales": 64.07,
+    "Scotland": 49.36,
+    "Northern Ireland": 19.45
+  },
+  "common_panel_rate_2024": 38.76,
+  "common_panel_rate_2025": 35.47
+}

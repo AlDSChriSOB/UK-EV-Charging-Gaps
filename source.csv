@@ -1,0 +1,771 @@
+code,area,licensing_name,country,year,devices,fast_devices,per_100k_population,plugin_cars
+E06000001,Hartlepool,Hartlepool,England,2024,33.0,8.0,35.1583724869754,925.0
+E06000001,Hartlepool,Hartlepool,England,2025,49.0,14.0,52.2,1433.0
+E06000002,Middlesbrough,Middlesbrough,England,2024,69.0,24.0,46.5320160501737,1167.0
+E06000002,Middlesbrough,Middlesbrough,England,2025,94.0,27.0,63.39,1917.0
+E06000003,Redcar and Cleveland,Redcar and Cleveland,England,2024,70.0,15.0,51.0297065791872,1272.0
+E06000003,Redcar and Cleveland,Redcar and Cleveland,England,2025,84.0,19.0,61.24,1945.0
+E06000004,Stockton-on-Tees,Stockton-on-Tees,England,2024,126.0,40.0,63.0107118210096,2679.0
+E06000004,Stockton-on-Tees,Stockton-on-Tees,England,2025,155.0,49.0,77.51,4170.0
+E06000005,Darlington,Darlington,England,2024,108.0,9.0,98.6580675807763,1603.0
+E06000005,Darlington,Darlington,England,2025,113.0,13.0,103.23,2282.0
+E06000006,Halton,Halton,England,2024,62.0,8.0,48.0754319034769,2901.0
+E06000006,Halton,Halton,England,2025,66.0,8.0,51.18,4230.0
+E06000007,Warrington,Warrington,England,2024,160.0,34.0,75.6215143208243,4294.0
+E06000007,Warrington,Warrington,England,2025,235.0,68.0,111.07,6293.0
+E06000008,Blackburn with Darwen,Blackburn with Darwen,England,2024,54.0,21.0,34.6682759594766,1848.0
+E06000008,Blackburn with Darwen,Blackburn with Darwen,England,2025,67.0,30.0,43.01,2829.0
+E06000009,Blackpool,Blackpool,England,2024,83.0,9.0,58.626583977284,1247.0
+E06000009,Blackpool,Blackpool,England,2025,99.0,22.0,69.93,1838.0
+E06000010,"Kingston upon Hull, City of","Kingston upon Hull, City of",England,2024,135.0,37.0,50.2135003645128,2049.0
+E06000010,"Kingston upon Hull, City of","Kingston upon Hull, City of",England,2025,175.0,55.0,65.09,3292.0
+E06000011,East Riding of Yorkshire,East Riding of Yorkshire,England,2024,203.0,27.0,58.6181704778103,6016.0
+E06000011,East Riding of Yorkshire,East Riding of Yorkshire,England,2025,251.0,39.0,72.48,8947.0
+E06000012,North East Lincolnshire,North East Lincolnshire,England,2024,79.0,46.0,50.0779694968115,1774.0
+E06000012,North East Lincolnshire,North East Lincolnshire,England,2025,77.0,35.0,48.81,2670.0
+E06000013,North Lincolnshire,North Lincolnshire,England,2024,86.0,22.0,50.5757401112666,2516.0
+E06000013,North Lincolnshire,North Lincolnshire,England,2025,126.0,25.0,74.1,3748.0
+E06000014,York [Note 13],York,England,2024,156.0,35.0,76.264599048648,3169.0
+E06000014,York [Note 13],York,England,2025,159.0,50.0,77.73,4514.0
+E06000015,Derby,Derby,England,2024,190.0,82.0,72.1089984439637,5985.0
+E06000015,Derby,Derby,England,2025,202.0,102.0,76.66,8853.0
+E06000016,Leicester,Leicester,England,2024,205.0,71.0,54.901057581836,8842.0
+E06000016,Leicester,Leicester,England,2025,206.0,72.0,55.17,5659.0
+E06000017,Rutland,Rutland,England,2024,34.0,7.0,82.6225365118709,1016.0
+E06000017,Rutland,Rutland,England,2025,39.0,5.0,94.77,1318.0
+E06000018,Nottingham,Nottingham,England,2024,300.0,87.0,91.3205870087333,3192.0
+E06000018,Nottingham,Nottingham,England,2025,318.0,115.0,96.8,4515.0
+E06000019,"Herefordshire, County of","Herefordshire, County of",England,2024,114.0,23.0,60.40727218775,3415.0
+E06000019,"Herefordshire, County of","Herefordshire, County of",England,2025,153.0,21.0,81.07,4644.0
+E06000020,Telford and Wrekin,Telford and Wrekin,England,2024,83.0,41.0,43.9453383526322,2936.0
+E06000020,Telford and Wrekin,Telford and Wrekin,England,2025,111.0,56.0,58.77,4755.0
+E06000021,Stoke-on-Trent,Stoke-on-Trent,England,2024,129.0,50.0,49.6220645086839,2788.0
+E06000021,Stoke-on-Trent,Stoke-on-Trent,England,2025,158.0,75.0,60.78,4079.0
+E06000022,Bath and North East Somerset,Bath and North East Somerset,England,2024,101.0,18.0,51.6312404788925,3942.0
+E06000022,Bath and North East Somerset,Bath and North East Somerset,England,2025,121.0,23.0,61.86,4967.0
+E06000023,"Bristol, City of","Bristol, City of",England,2024,168.0,58.0,35.0713116670563,5584.0
+E06000023,"Bristol, City of","Bristol, City of",England,2025,187.0,84.0,39.04,7283.0
+E06000024,North Somerset,North Somerset,England,2024,124.0,45.0,56.583540578156,4972.0
+E06000024,North Somerset,North Somerset,England,2025,163.0,48.0,74.38,6634.0
+E06000025,South Gloucestershire,South Gloucestershire,England,2024,298.0,153.0,101.097484436755,48725.0
+E06000025,South Gloucestershire,South Gloucestershire,England,2025,292.0,143.0,99.06,58040.0
+E06000026,Plymouth,Plymouth,England,2024,264.0,69.0,98.9275355801875,2122.0
+E06000026,Plymouth,Plymouth,England,2025,365.0,110.0,136.77,3230.0
+E06000027,Torbay,Torbay,England,2024,42.0,14.0,30.1120598799819,1560.0
+E06000027,Torbay,Torbay,England,2025,85.0,25.0,60.94,2088.0
+E06000030,Swindon,Swindon,England,2024,207.0,45.0,87.8395294856508,68017.0
+E06000030,Swindon,Swindon,England,2025,200.0,79.0,84.87,55803.0
+E06000031,Peterborough,Peterborough,England,2024,124.0,41.0,56.9578098803427,61983.0
+E06000031,Peterborough,Peterborough,England,2025,161.0,65.0,73.95,88922.0
+E06000032,Luton,Luton,England,2024,92.0,37.0,40.5334555211413,2594.0
+E06000032,Luton,Luton,England,2025,120.0,47.0,52.87,3909.0
+E06000033,Southend-on-Sea,Southend-on-Sea,England,2024,55.0,29.0,30.4010170522068,2064.0
+E06000033,Southend-on-Sea,Southend-on-Sea,England,2025,45.0,22.0,24.87,2855.0
+E06000034,Thurrock,Thurrock,England,2024,143.0,66.0,80.847142364468,2887.0
+E06000034,Thurrock,Thurrock,England,2025,169.0,71.0,95.55,4208.0
+E06000035,Medway,Medway,England,2024,199.0,62.0,70.3921443781791,4203.0
+E06000035,Medway,Medway,England,2025,181.0,66.0,64.03,5893.0
+E06000036,Bracknell Forest,Bracknell Forest,England,2024,107.0,7.0,84.3309873030635,3691.0
+E06000036,Bracknell Forest,Bracknell Forest,England,2025,125.0,29.0,98.52,5210.0
+E06000037,West Berkshire,West Berkshire,England,2024,273.0,87.0,168.295163825787,4395.0
+E06000037,West Berkshire,West Berkshire,England,2025,326.0,125.0,200.97,5825.0
+E06000038,Reading,Reading,England,2024,323.0,30.0,184.761468939481,2254.0
+E06000038,Reading,Reading,England,2025,317.0,32.0,181.33,3108.0
+E06000039,Slough,Slough,England,2024,112.0,51.0,70.3597140380194,45679.0
+E06000039,Slough,Slough,England,2025,118.0,33.0,74.13,46939.0
+E06000040,Windsor and Maidenhead,Windsor and Maidenhead,England,2024,156.0,9.0,100.815572128372,74508.0
+E06000040,Windsor and Maidenhead,Windsor and Maidenhead,England,2025,149.0,11.0,96.29,153403.0
+E06000041,Wokingham,Wokingham,England,2024,199.0,49.0,109.964800212193,5490.0
+E06000041,Wokingham,Wokingham,England,2025,316.0,50.0,174.62,7394.0
+E06000042,Milton Keynes,Milton Keynes,England,2024,671.0,192.0,229.652953658704,63810.0
+E06000042,Milton Keynes,Milton Keynes,England,2025,879.0,237.0,300.84,103994.0
+E06000043,Brighton and Hove,Brighton and Hove,England,2024,494.0,62.0,177.720216574029,3428.0
+E06000043,Brighton and Hove,Brighton and Hove,England,2025,575.0,22.0,206.86,4478.0
+E06000044,Portsmouth,Portsmouth,England,2024,147.0,19.0,70.5306592457538,18157.0
+E06000044,Portsmouth,Portsmouth,England,2025,255.0,29.0,122.35,21356.0
+E06000045,Southampton,Southampton,England,2024,77.0,20.0,30.4722405803181,2308.0
+E06000045,Southampton,Southampton,England,2025,126.0,25.0,49.86,3281.0
+E06000046,Isle of Wight,Isle of Wight,England,2024,99.0,14.0,70.3154963989943,1887.0
+E06000046,Isle of Wight,Isle of Wight,England,2025,136.0,21.0,96.6,2436.0
+E06000047,County Durham,County Durham,England,2024,359.0,95.0,67.9760739367614,6701.0
+E06000047,County Durham,County Durham,England,2025,482.0,134.0,91.27,10134.0
+E06000049,Cheshire East,Cheshire East,England,2024,213.0,57.0,52.3950438716248,11027.0
+E06000049,Cheshire East,Cheshire East,England,2025,327.0,111.0,80.44,15339.0
+E06000050,Cheshire West and Chester,Cheshire West and Chester,England,2024,228.0,45.0,63.0367105896144,7303.0
+E06000050,Cheshire West and Chester,Cheshire West and Chester,England,2025,281.0,64.0,77.69,31770.0
+E06000051,Shropshire,Shropshire,England,2024,384.0,46.0,117.367304647623,5544.0
+E06000051,Shropshire,Shropshire,England,2025,446.0,68.0,136.32,7846.0
+E06000052,Cornwall,Cornwall,England,2024,748.0,162.0,129.993587214748,7796.0
+E06000052,Cornwall,Cornwall,England,2025,883.0,164.0,153.45,10751.0
+E06000053,Isles of Scilly,Isles of Scilly,England,2024,0.0,0.0,0.0,20.0
+E06000053,Isles of Scilly,Isles of Scilly,England,2025,8.0,0.0,350.72,22.0
+E06000054,Wiltshire,Wiltshire,England,2024,440.0,139.0,85.290326332419,35672.0
+E06000054,Wiltshire,Wiltshire,England,2025,491.0,183.0,95.18,42880.0
+E06000055,Bedford,Bedford,England,2024,214.0,70.0,114.154033264699,4098.0
+E06000055,Bedford,Bedford,England,2025,202.0,63.0,107.75,5826.0
+E06000056,Central Bedfordshire,Central Bedfordshire,England,2024,299.0,70.0,99.1704836799878,7349.0
+E06000056,Central Bedfordshire,Central Bedfordshire,England,2025,389.0,128.0,129.02,9994.0
+E06000057,Northumberland,Northumberland,England,2024,518.0,122.0,159.698115068966,5608.0
+E06000057,Northumberland,Northumberland,England,2025,611.0,137.0,188.37,7965.0
+E06000058,"Bournemouth, Christchurch and Poole","Bournemouth, Christchurch and Poole",England,2024,226.0,85.0,56.2331735913092,6084.0
+E06000058,"Bournemouth, Christchurch and Poole","Bournemouth, Christchurch and Poole",England,2025,248.0,97.0,61.71,8282.0
+E06000059,Dorset,Dorset,England,2024,267.0,85.0,69.6629565271842,6786.0
+E06000059,Dorset,Dorset,England,2025,447.0,124.0,116.63,9267.0
+E06000060,Buckinghamshire,Buckinghamshire,England,2024,354.0,69.0,63.1681504044368,16346.0
+E06000060,Buckinghamshire,Buckinghamshire,England,2025,406.0,79.0,72.45,21321.0
+E06000061,North Northamptonshire (from April 2021),North Northamptonshire,England,2024,251.0,69.0,69.068374939462,9688.0
+E06000061,North Northamptonshire (from April 2021),North Northamptonshire,England,2025,305.0,88.0,83.93,13902.0
+E06000062,West Northamptonshire (from April 2021),West Northamptonshire,England,2024,337.0,115.0,78.5523981790762,8244.0
+E06000062,West Northamptonshire (from April 2021),West Northamptonshire,England,2025,375.0,125.0,87.41,11762.0
+E06000063,Cumberland (from April 2023),Cumberland,England,2024,295.0,117.0,107.120810486946,3201.0
+E06000063,Cumberland (from April 2023),Cumberland,England,2025,327.0,107.0,118.74,4719.0
+E06000064,Westmorland and Furness (from April 2023),Westmorland and Furness,England,2024,467.0,77.0,205.145776500925,3171.0
+E06000064,Westmorland and Furness (from April 2023),Westmorland and Furness,England,2025,579.0,103.0,254.35,4364.0
+E06000065,North Yorkshire (from April 2023),North Yorkshire,England,2024,757.0,144.0,121.411192604342,14183.0
+E06000065,North Yorkshire (from April 2023),North Yorkshire,England,2025,905.0,204.0,145.15,19802.0
+E06000066,Somerset (from April 2023),Somerset,England,2024,481.0,112.0,83.3836061936164,9032.0
+E06000066,Somerset (from April 2023),Somerset,England,2025,533.0,138.0,92.4,12484.0
+E07000008,Cambridge,Cambridge,England,2024,240.0,50.0,163.270859553046,2032.0
+E07000008,Cambridge,Cambridge,England,2025,334.0,46.0,227.22,2572.0
+E07000009,East Cambridgeshire,East Cambridgeshire,England,2024,49.0,6.0,54.813522160324,1990.0
+E07000009,East Cambridgeshire,East Cambridgeshire,England,2025,67.0,7.0,74.95,2789.0
+E07000010,Fenland,Fenland,England,2024,19.0,4.0,18.4403358082205,1407.0
+E07000010,Fenland,Fenland,England,2025,25.0,5.0,24.26,2032.0
+E07000011,Huntingdonshire,Huntingdonshire,England,2024,121.0,66.0,65.7422902223285,5703.0
+E07000011,Huntingdonshire,Huntingdonshire,England,2025,176.0,97.0,95.63,7734.0
+E07000012,South Cambridgeshire,South Cambridgeshire,England,2024,157.0,41.0,94.7878743970103,5223.0
+E07000012,South Cambridgeshire,South Cambridgeshire,England,2025,254.0,80.0,153.35,6873.0
+E07000026,Allerdale (abolished April 2023),,England,2024,,,,
+E07000026,Allerdale (abolished April 2023),,England,2025,,,,
+E07000027,Barrow-in-Furness (abolished April 2023),,England,2024,,,,
+E07000027,Barrow-in-Furness (abolished April 2023),,England,2025,,,,
+E07000028,Carlisle (abolished April 2023),,England,2024,,,,
+E07000028,Carlisle (abolished April 2023),,England,2025,,,,
+E07000029,Copeland (abolished April 2023),,England,2024,,,,
+E07000029,Copeland (abolished April 2023),,England,2025,,,,
+E07000030,Eden (abolished April 2023),,England,2024,,,,
+E07000030,Eden (abolished April 2023),,England,2025,,,,
+E07000031,South Lakeland (abolished April 2023),,England,2024,,,,
+E07000031,South Lakeland (abolished April 2023),,England,2025,,,,
+E07000032,Amber Valley,Amber Valley,England,2024,59.0,24.0,46.477186791026,2386.0
+E07000032,Amber Valley,Amber Valley,England,2025,68.0,27.0,53.57,3512.0
+E07000033,Bolsover,Bolsover,England,2024,73.0,18.0,89.5123416673819,1350.0
+E07000033,Bolsover,Bolsover,England,2025,98.0,33.0,120.17,2061.0
+E07000034,Chesterfield,Chesterfield,England,2024,113.0,59.0,108.539045240611,3235.0
+E07000034,Chesterfield,Chesterfield,England,2025,117.0,51.0,112.38,4226.0
+E07000035,Derbyshire Dales,Derbyshire Dales,England,2024,69.0,12.0,96.1645668413424,1621.0
+E07000035,Derbyshire Dales,Derbyshire Dales,England,2025,91.0,17.0,126.83,2182.0
+E07000036,Erewash,Erewash,England,2024,38.0,17.0,33.6045277679519,1710.0
+E07000036,Erewash,Erewash,England,2025,57.0,33.0,50.41,2526.0
+E07000037,High Peak,High Peak,England,2024,58.0,19.0,63.6600116344159,1556.0
+E07000037,High Peak,High Peak,England,2025,71.0,21.0,77.93,2169.0
+E07000038,North East Derbyshire,North East Derbyshire,England,2024,23.0,3.0,22.1616256997774,1851.0
+E07000038,North East Derbyshire,North East Derbyshire,England,2025,20.0,2.0,19.27,2732.0
+E07000039,South Derbyshire,South Derbyshire,England,2024,64.0,8.0,57.5886550349581,2387.0
+E07000039,South Derbyshire,South Derbyshire,England,2025,81.0,13.0,72.89,3557.0
+E07000040,East Devon,East Devon,England,2024,169.0,40.0,109.385113268608,2676.0
+E07000040,East Devon,East Devon,England,2025,202.0,69.0,130.74,3685.0
+E07000041,Exeter,Exeter,England,2024,222.0,91.0,164.518782561009,4233.0
+E07000041,Exeter,Exeter,England,2025,254.0,104.0,188.23,5214.0
+E07000042,Mid Devon,Mid Devon,England,2024,53.0,21.0,63.2563912825532,1294.0
+E07000042,Mid Devon,Mid Devon,England,2025,58.0,27.0,69.22,1764.0
+E07000043,North Devon,North Devon,England,2024,104.0,20.0,103.477438933386,1468.0
+E07000043,North Devon,North Devon,England,2025,139.0,41.0,138.3,1919.0
+E07000044,South Hams,South Hams,England,2024,97.0,6.0,108.00338484835,1796.0
+E07000044,South Hams,South Hams,England,2025,102.0,13.0,113.57,2394.0
+E07000045,Teignbridge,Teignbridge,England,2024,111.0,47.0,81.646463457691,2287.0
+E07000045,Teignbridge,Teignbridge,England,2025,141.0,34.0,103.71,3074.0
+E07000046,Torridge,Torridge,England,2024,50.0,6.0,72.849129452903,940.0
+E07000046,Torridge,Torridge,England,2025,54.0,3.0,78.68,1262.0
+E07000047,West Devon,West Devon,England,2024,51.0,19.0,87.6439250730366,879.0
+E07000047,West Devon,West Devon,England,2025,76.0,33.0,130.61,1223.0
+E07000061,Eastbourne,Eastbourne,England,2024,65.0,15.0,63.571547331462,1275.0
+E07000061,Eastbourne,Eastbourne,England,2025,76.0,19.0,74.33,1844.0
+E07000062,Hastings,Hastings,England,2024,40.0,12.0,44.1393922005694,808.0
+E07000062,Hastings,Hastings,England,2025,33.0,12.0,36.41,1221.0
+E07000063,Lewes,Lewes,England,2024,136.0,9.0,135.0854713589,1794.0
+E07000063,Lewes,Lewes,England,2025,122.0,9.0,121.18,2407.0
+E07000064,Rother,Rother,England,2024,36.0,15.0,38.2319831779274,1659.0
+E07000064,Rother,Rother,England,2025,38.0,17.0,40.36,2264.0
+E07000065,Wealden,Wealden,England,2024,139.0,13.0,85.2697960886315,3732.0
+E07000065,Wealden,Wealden,England,2025,152.0,21.0,93.24,4949.0
+E07000066,Basildon,Basildon,England,2024,81.0,28.0,42.8916377192239,5510.0
+E07000066,Basildon,Basildon,England,2025,54.0,27.0,28.59,7689.0
+E07000067,Braintree,Braintree,England,2024,128.0,63.0,81.1765526601176,2668.0
+E07000067,Braintree,Braintree,England,2025,107.0,47.0,67.86,3722.0
+E07000068,Brentwood,Brentwood,England,2024,38.0,18.0,49.1387782547975,1903.0
+E07000068,Brentwood,Brentwood,England,2025,49.0,20.0,63.36,2540.0
+E07000069,Castle Point,Castle Point,England,2024,3.0,3.0,3.34332616375612,1203.0
+E07000069,Castle Point,Castle Point,England,2025,19.0,14.0,21.17,1777.0
+E07000070,Chelmsford,Chelmsford,England,2024,70.0,32.0,38.1833455156388,3829.0
+E07000070,Chelmsford,Chelmsford,England,2025,93.0,46.0,50.73,5187.0
+E07000071,Colchester,Colchester,England,2024,97.0,47.0,49.8986594236448,3248.0
+E07000071,Colchester,Colchester,England,2025,106.0,52.0,54.53,4443.0
+E07000072,Epping Forest,Epping Forest,England,2024,75.0,32.0,55.560082673403,3517.0
+E07000072,Epping Forest,Epping Forest,England,2025,100.0,53.0,74.08,4488.0
+E07000073,Harlow,Harlow,England,2024,40.0,7.0,42.3688419536273,1263.0
+E07000073,Harlow,Harlow,England,2025,39.0,7.0,41.31,1892.0
+E07000074,Maldon,Maldon,England,2024,28.0,8.0,41.4483228232229,1377.0
+E07000074,Maldon,Maldon,England,2025,25.0,8.0,37.01,1870.0
+E07000075,Rochford,Rochford,England,2024,39.0,15.0,44.716565767749,1569.0
+E07000075,Rochford,Rochford,England,2025,33.0,16.0,37.84,2245.0
+E07000076,Tendring,Tendring,England,2024,38.0,15.0,25.0906233699348,1909.0
+E07000076,Tendring,Tendring,England,2025,80.0,45.0,52.82,2725.0
+E07000077,Uttlesford,Uttlesford,England,2024,78.0,52.0,84.2532783166627,2910.0
+E07000077,Uttlesford,Uttlesford,England,2025,87.0,54.0,93.97,4295.0
+E07000078,Cheltenham,Cheltenham,England,2024,182.0,13.0,152.385417887704,2164.0
+E07000078,Cheltenham,Cheltenham,England,2025,242.0,27.0,202.62,2932.0
+E07000079,Cotswold,Cotswold,England,2024,148.0,12.0,162.083429159685,2501.0
+E07000079,Cotswold,Cotswold,England,2025,230.0,20.0,251.89,3243.0
+E07000080,Forest of Dean,Forest of Dean,England,2024,80.0,13.0,90.9742201803564,1492.0
+E07000080,Forest of Dean,Forest of Dean,England,2025,152.0,23.0,172.85,2084.0
+E07000081,Gloucester,Gloucester,England,2024,108.0,17.0,80.8855469510642,1795.0
+E07000081,Gloucester,Gloucester,England,2025,125.0,21.0,93.62,2527.0
+E07000082,Stroud,Stroud,England,2024,217.0,68.0,176.129215535084,3000.0
+E07000082,Stroud,Stroud,England,2025,239.0,113.0,193.99,4045.0
+E07000083,Tewkesbury,Tewkesbury,England,2024,52.0,20.0,53.6082474226804,2305.0
+E07000083,Tewkesbury,Tewkesbury,England,2025,96.0,17.0,98.97,3141.0
+E07000084,Basingstoke and Deane,Basingstoke and Deane,England,2024,120.0,27.0,63.8919799592156,4021.0
+E07000084,Basingstoke and Deane,Basingstoke and Deane,England,2025,166.0,50.0,88.38,5506.0
+E07000085,East Hampshire,East Hampshire,England,2024,48.0,19.0,37.7005788609713,3361.0
+E07000085,East Hampshire,East Hampshire,England,2025,61.0,26.0,47.91,4404.0
+E07000086,Eastleigh,Eastleigh,England,2024,103.0,14.0,74.1353870514989,2975.0
+E07000086,Eastleigh,Eastleigh,England,2025,127.0,23.0,91.41,4199.0
+E07000087,Fareham,Fareham,England,2024,33.0,16.0,28.8091351148437,2446.0
+E07000087,Fareham,Fareham,England,2025,58.0,19.0,50.63,3374.0
+E07000088,Gosport,Gosport,England,2024,37.0,14.0,44.9656681047579,810.0
+E07000088,Gosport,Gosport,England,2025,63.0,29.0,76.56,1217.0
+E07000089,Hart,Hart,England,2024,138.0,57.0,136.755524725002,3275.0
+E07000089,Hart,Hart,England,2025,135.0,63.0,133.78,4341.0
+E07000090,Havant,Havant,England,2024,54.0,21.0,43.2505166033928,2153.0
+E07000090,Havant,Havant,England,2025,48.0,26.0,38.44,2863.0
+E07000091,New Forest,New Forest,England,2024,127.0,25.0,72.1828784485796,3679.0
+E07000091,New Forest,New Forest,England,2025,177.0,45.0,100.6,4974.0
+E07000092,Rushmoor,Rushmoor,England,2024,81.0,18.0,80.1504056995844,11372.0
+E07000092,Rushmoor,Rushmoor,England,2025,122.0,20.0,120.72,12923.0
+E07000093,Test Valley,Test Valley,England,2024,89.0,34.0,66.9822609899828,3250.0
+E07000093,Test Valley,Test Valley,England,2025,101.0,38.0,76.01,4286.0
+E07000094,Winchester,Winchester,England,2024,182.0,38.0,139.711978383026,3833.0
+E07000094,Winchester,Winchester,England,2025,219.0,83.0,168.11,4958.0
+E07000095,Broxbourne,Broxbourne,England,2024,68.0,14.0,68.6154808633442,1669.0
+E07000095,Broxbourne,Broxbourne,England,2025,88.0,33.0,88.8,2364.0
+E07000096,Dacorum,Dacorum,England,2024,121.0,44.0,77.5029944338759,3637.0
+E07000096,Dacorum,Dacorum,England,2025,171.0,54.0,109.53,4774.0
+E07000098,Hertsmere,Hertsmere,England,2024,97.0,66.0,89.7267496716186,3430.0
+E07000098,Hertsmere,Hertsmere,England,2025,140.0,86.0,129.5,4373.0
+E07000099,North Hertfordshire,North Hertfordshire,England,2024,55.0,21.0,40.996131455959,3177.0
+E07000099,North Hertfordshire,North Hertfordshire,England,2025,87.0,43.0,64.85,4320.0
+E07000102,Three Rivers,Three Rivers,England,2024,53.0,5.0,56.3092974087099,2835.0
+E07000102,Three Rivers,Three Rivers,England,2025,109.0,13.0,115.81,3633.0
+E07000103,Watford,Watford,England,2024,453.0,13.0,439.673496326348,2071.0
+E07000103,Watford,Watford,England,2025,541.0,40.0,525.08,2725.0
+E07000105,Ashford,Ashford,England,2024,98.0,16.0,72.2660570754369,2601.0
+E07000105,Ashford,Ashford,England,2025,122.0,25.0,89.96,3610.0
+E07000106,Canterbury,Canterbury,England,2024,94.0,25.0,59.6635988575056,2586.0
+E07000106,Canterbury,Canterbury,England,2025,120.0,23.0,76.17,3658.0
+E07000107,Dartford,Dartford,England,2024,112.0,44.0,94.260225551254,2511.0
+E07000107,Dartford,Dartford,England,2025,168.0,64.0,141.39,3598.0
+E07000108,Dover,Dover,England,2024,108.0,34.0,91.9360193406144,1547.0
+E07000108,Dover,Dover,England,2025,125.0,50.0,106.41,2232.0
+E07000109,Gravesham,Gravesham,England,2024,70.0,7.0,65.4389081050762,1935.0
+E07000109,Gravesham,Gravesham,England,2025,68.0,16.0,63.57,2624.0
+E07000110,Maidstone,Maidstone,England,2024,72.0,32.0,39.9051145055091,3533.0
+E07000110,Maidstone,Maidstone,England,2025,101.0,53.0,55.98,4858.0
+E07000111,Sevenoaks,Sevenoaks,England,2024,80.0,18.0,66.057833633346,3671.0
+E07000111,Sevenoaks,Sevenoaks,England,2025,98.0,21.0,80.92,4642.0
+E07000112,Folkestone and Hythe,Folkestone and Hythe,England,2024,151.0,25.0,136.977602801237,1521.0
+E07000112,Folkestone and Hythe,Folkestone and Hythe,England,2025,189.0,47.0,171.45,2182.0
+E07000113,Swale,Swale,England,2024,82.0,16.0,53.033585781825,2117.0
+E07000113,Swale,Swale,England,2025,121.0,49.0,78.26,3117.0
+E07000114,Thanet,Thanet,England,2024,56.0,22.0,39.8041069308901,1631.0
+E07000114,Thanet,Thanet,England,2025,63.0,21.0,44.78,2373.0
+E07000115,Tonbridge and Malling,Tonbridge and Malling,England,2024,85.0,19.0,63.5937184369412,3347.0
+E07000115,Tonbridge and Malling,Tonbridge and Malling,England,2025,146.0,28.0,109.23,4377.0
+E07000116,Tunbridge Wells,Tunbridge Wells,England,2024,43.0,18.0,37.0600199951736,2793.0
+E07000116,Tunbridge Wells,Tunbridge Wells,England,2025,83.0,28.0,71.53,3611.0
+E07000117,Burnley,Burnley,England,2024,57.0,19.0,59.65275815516,895.0
+E07000117,Burnley,Burnley,England,2025,73.0,26.0,76.4,1366.0
+E07000118,Chorley,Chorley,England,2024,88.0,71.0,74.1839762611276,2246.0
+E07000118,Chorley,Chorley,England,2025,112.0,88.0,94.42,3263.0
+E07000119,Fylde,Fylde,England,2024,47.0,22.0,56.6210485736315,1573.0
+E07000119,Fylde,Fylde,England,2025,73.0,39.0,87.94,2314.0
+E07000120,Hyndburn,Hyndburn,England,2024,36.0,10.0,43.2624710081357,961.0
+E07000120,Hyndburn,Hyndburn,England,2025,37.0,18.0,44.46,1357.0
+E07000121,Lancaster,Lancaster,England,2024,163.0,39.0,112.844938592969,1744.0
+E07000121,Lancaster,Lancaster,England,2025,168.0,43.0,116.31,2510.0
+E07000122,Pendle,Pendle,England,2024,20.0,5.0,20.8094891270419,970.0
+E07000122,Pendle,Pendle,England,2025,27.0,13.0,28.09,1419.0
+E07000123,Preston,Preston,England,2024,83.0,39.0,54.755841722632,2214.0
+E07000123,Preston,Preston,England,2025,83.0,42.0,54.76,3179.0
+E07000124,Ribble Valley,Ribble Valley,England,2024,43.0,1.0,68.1382413995278,1435.0
+E07000124,Ribble Valley,Ribble Valley,England,2025,61.0,4.0,96.66,2122.0
+E07000125,Rossendale,Rossendale,England,2024,78.0,26.0,109.598280150065,1081.0
+E07000125,Rossendale,Rossendale,England,2025,92.0,19.0,129.27,1573.0
+E07000126,South Ribble,South Ribble,England,2024,110.0,51.0,98.0689335449245,1939.0
+E07000126,South Ribble,South Ribble,England,2025,120.0,65.0,106.98,3017.0
+E07000127,West Lancashire,West Lancashire,England,2024,98.0,23.0,82.0997428099894,2262.0
+E07000127,West Lancashire,West Lancashire,England,2025,104.0,26.0,87.13,3564.0
+E07000128,Wyre,Wyre,England,2024,86.0,30.0,74.9070194845352,1819.0
+E07000128,Wyre,Wyre,England,2025,107.0,48.0,93.2,2732.0
+E07000129,Blaby,Blaby,England,2024,103.0,37.0,98.8654470062007,2531.0
+E07000129,Blaby,Blaby,England,2025,119.0,62.0,114.22,3517.0
+E07000130,Charnwood,Charnwood,England,2024,96.0,39.0,51.9626734795505,3323.0
+E07000130,Charnwood,Charnwood,England,2025,134.0,35.0,72.53,4760.0
+E07000131,Harborough,Harborough,England,2024,102.0,26.0,101.511728585504,4989.0
+E07000131,Harborough,Harborough,England,2025,102.0,19.0,101.51,6318.0
+E07000132,Hinckley and Bosworth,Hinckley and Bosworth,England,2024,87.0,17.0,76.116817442125,2234.0
+E07000132,Hinckley and Bosworth,Hinckley and Bosworth,England,2025,73.0,16.0,63.87,3298.0
+E07000133,Melton,Melton,England,2024,15.0,2.0,28.6079377491275,1121.0
+E07000133,Melton,Melton,England,2025,14.0,4.0,26.7,1585.0
+E07000134,North West Leicestershire,North West Leicestershire,England,2024,59.0,17.0,54.7960472546252,2410.0
+E07000134,North West Leicestershire,North West Leicestershire,England,2025,99.0,23.0,91.95,3549.0
+E07000135,Oadby and Wigston,Oadby and Wigston,England,2024,43.0,8.0,73.7045988241545,968.0
+E07000135,Oadby and Wigston,Oadby and Wigston,England,2025,47.0,8.0,80.56,1419.0
+E07000136,Boston,Boston,England,2024,43.0,19.0,60.7293167245714,812.0
+E07000136,Boston,Boston,England,2025,57.0,31.0,80.5,1269.0
+E07000137,East Lindsey,East Lindsey,England,2024,90.0,11.0,62.3203960807395,1971.0
+E07000137,East Lindsey,East Lindsey,England,2025,131.0,18.0,90.71,2954.0
+E07000138,Lincoln,Lincoln,England,2024,147.0,37.0,143.351699253986,1019.0
+E07000138,Lincoln,Lincoln,England,2025,136.0,36.0,132.62,1473.0
+E07000139,North Kesteven,North Kesteven,England,2024,33.0,16.0,27.566849610305,2413.0
+E07000139,North Kesteven,North Kesteven,England,2025,44.0,17.0,36.76,3534.0
+E07000140,South Holland,South Holland,England,2024,42.0,10.0,43.3065588814534,1524.0
+E07000140,South Holland,South Holland,England,2025,41.0,11.0,42.28,2340.0
+E07000141,South Kesteven,South Kesteven,England,2024,109.0,60.0,75.5637820712795,2697.0
+E07000141,South Kesteven,South Kesteven,England,2025,107.0,57.0,74.18,4028.0
+E07000142,West Lindsey,West Lindsey,England,2024,41.0,23.0,42.3479347635229,1868.0
+E07000142,West Lindsey,West Lindsey,England,2025,46.0,23.0,47.51,2711.0
+E07000143,Breckland,Breckland,England,2024,101.0,31.0,70.3935767603621,2150.0
+E07000143,Breckland,Breckland,England,2025,107.0,33.0,74.58,3184.0
+E07000144,Broadland,Broadland,England,2024,94.0,44.0,70.2163260427871,2480.0
+E07000144,Broadland,Broadland,England,2025,111.0,43.0,82.92,3528.0
+E07000145,Great Yarmouth,Great Yarmouth,England,2024,96.0,33.0,96.1326630750436,940.0
+E07000145,Great Yarmouth,Great Yarmouth,England,2025,101.0,28.0,101.14,1364.0
+E07000146,King's Lynn and West Norfolk,King's Lynn and West Norfolk,England,2024,125.0,39.0,80.2614597312204,2243.0
+E07000146,King's Lynn and West Norfolk,King's Lynn and West Norfolk,England,2025,149.0,49.0,95.67,3278.0
+E07000147,North Norfolk,North Norfolk,England,2024,101.0,6.0,97.8426186947214,1520.0
+E07000147,North Norfolk,North Norfolk,England,2025,142.0,6.0,137.56,2066.0
+E07000148,Norwich,Norwich,England,2024,115.0,30.0,79.5710084760422,1377.0
+E07000148,Norwich,Norwich,England,2025,187.0,37.0,129.39,1884.0
+E07000149,South Norfolk,South Norfolk,England,2024,88.0,12.0,60.8604842558077,2854.0
+E07000149,South Norfolk,South Norfolk,England,2025,164.0,19.0,113.42,3987.0
+E07000150,Corby (abolished April 2021),,England,2024,,,,
+E07000150,Corby (abolished April 2021),,England,2025,,,,
+E07000151,Daventry (abolished April 2021),,England,2024,,,,
+E07000151,Daventry (abolished April 2021),,England,2025,,,,
+E07000152,East Northamptonshire (abolished April 2021),,England,2024,,,,
+E07000152,East Northamptonshire (abolished April 2021),,England,2025,,,,
+E07000153,Kettering (abolished April 2021),,England,2024,,,,
+E07000153,Kettering (abolished April 2021),,England,2025,,,,
+E07000154,Northampton (abolished April 2021),,England,2024,,,,
+E07000154,Northampton (abolished April 2021),,England,2025,,,,
+E07000155,South Northamptonshire (abolished April 2021),,England,2024,,,,
+E07000155,South Northamptonshire (abolished April 2021),,England,2025,,,,
+E07000156,Wellingborough (abolished April 2021),,England,2024,,,,
+E07000156,Wellingborough (abolished April 2021),,England,2025,,,,
+E07000163,Craven (abolished April 2023),,England,2024,,,,
+E07000163,Craven (abolished April 2023),,England,2025,,,,
+E07000164,Hambleton (abolished April 2023),,England,2024,,,,
+E07000164,Hambleton (abolished April 2023),,England,2025,,,,
+E07000165,Harrogate (abolished April 2023),,England,2024,,,,
+E07000165,Harrogate (abolished April 2023),,England,2025,,,,
+E07000166,Richmondshire (abolished April 2023),,England,2024,,,,
+E07000166,Richmondshire (abolished April 2023),,England,2025,,,,
+E07000167,Ryedale (abolished April 2023),,England,2024,,,,
+E07000167,Ryedale (abolished April 2023),,England,2025,,,,
+E07000168,Scarborough (abolished April 2023),,England,2024,,,,
+E07000168,Scarborough (abolished April 2023),,England,2025,,,,
+E07000169,Selby (abolished April 2023),,England,2024,,,,
+E07000169,Selby (abolished April 2023),,England,2025,,,,
+E07000170,Ashfield,Ashfield,England,2024,88.0,21.0,69.1938134440434,1767.0
+E07000170,Ashfield,Ashfield,England,2025,61.0,25.0,47.96,2676.0
+E07000171,Bassetlaw,Bassetlaw,England,2024,92.0,54.0,76.65900076659,2081.0
+E07000171,Bassetlaw,Bassetlaw,England,2025,138.0,68.0,114.99,3179.0
+E07000172,Broxtowe,Broxtowe,England,2024,60.0,27.0,53.5174333038987,1773.0
+E07000172,Broxtowe,Broxtowe,England,2025,80.0,45.0,71.36,2662.0
+E07000173,Gedling,Gedling,England,2024,86.0,16.0,73.0485008069311,2062.0
+E07000173,Gedling,Gedling,England,2025,66.0,16.0,56.06,3054.0
+E07000174,Mansfield,Mansfield,England,2024,49.0,25.0,44.0976628238703,1610.0
+E07000174,Mansfield,Mansfield,England,2025,57.0,33.0,51.3,2400.0
+E07000175,Newark and Sherwood,Newark and Sherwood,England,2024,140.0,44.0,111.920312737331,2503.0
+E07000175,Newark and Sherwood,Newark and Sherwood,England,2025,168.0,65.0,134.3,3712.0
+E07000176,Rushcliffe,Rushcliffe,England,2024,98.0,60.0,80.6040367817605,3440.0
+E07000176,Rushcliffe,Rushcliffe,England,2025,90.0,52.0,74.02,4764.0
+E07000177,Cherwell,Cherwell,England,2024,262.0,91.0,159.605251134598,5945.0
+E07000177,Cherwell,Cherwell,England,2025,263.0,105.0,160.21,7241.0
+E07000178,Oxford,Oxford,England,2024,170.0,41.0,104.130297628892,2188.0
+E07000178,Oxford,Oxford,England,2025,198.0,39.0,121.28,2727.0
+E07000179,South Oxfordshire,South Oxfordshire,England,2024,101.0,29.0,66.5261493874325,4397.0
+E07000179,South Oxfordshire,South Oxfordshire,England,2025,117.0,31.0,77.06,5699.0
+E07000180,Vale of White Horse,Vale of White Horse,England,2024,166.0,23.0,116.805989473388,3877.0
+E07000180,Vale of White Horse,Vale of White Horse,England,2025,197.0,30.0,138.62,5238.0
+E07000181,West Oxfordshire,West Oxfordshire,England,2024,128.0,16.0,109.469074986316,2861.0
+E07000181,West Oxfordshire,West Oxfordshire,England,2025,171.0,20.0,146.24,3813.0
+E07000187,Mendip (abolished April 2023),,England,2024,,,,
+E07000187,Mendip (abolished April 2023),,England,2025,,,,
+E07000188,Sedgemoor (abolished April 2023),,England,2024,,,,
+E07000188,Sedgemoor (abolished April 2023),,England,2025,,,,
+E07000189,South Somerset (abolished April 2023),,England,2024,,,,
+E07000189,South Somerset (abolished April 2023),,England,2025,,,,
+E07000192,Cannock Chase,Cannock Chase,England,2024,54.0,35.0,53.3913387383824,1547.0
+E07000192,Cannock Chase,Cannock Chase,England,2025,80.0,56.0,79.1,2463.0
+E07000193,East Staffordshire,East Staffordshire,England,2024,102.0,47.0,81.1068702290076,2155.0
+E07000193,East Staffordshire,East Staffordshire,England,2025,116.0,49.0,92.24,3241.0
+E07000194,Lichfield,Lichfield,England,2024,35.0,13.0,32.3021264028352,2631.0
+E07000194,Lichfield,Lichfield,England,2025,48.0,19.0,44.3,4077.0
+E07000195,Newcastle-under-Lyme,Newcastle-under-Lyme,England,2024,76.0,45.0,60.6558816252584,1820.0
+E07000195,Newcastle-under-Lyme,Newcastle-under-Lyme,England,2025,143.0,50.0,114.13,2764.0
+E07000196,South Staffordshire,South Staffordshire,England,2024,104.0,67.0,93.250961650542,2085.0
+E07000196,South Staffordshire,South Staffordshire,England,2025,96.0,65.0,86.08,3084.0
+E07000197,Stafford,Stafford,England,2024,119.0,73.0,85.8152448258455,2915.0
+E07000197,Stafford,Stafford,England,2025,112.0,74.0,80.77,4251.0
+E07000198,Staffordshire Moorlands,Staffordshire Moorlands,England,2024,25.0,4.0,26.0690935254799,1490.0
+E07000198,Staffordshire Moorlands,Staffordshire Moorlands,England,2025,55.0,4.0,57.35,2089.0
+E07000199,Tamworth,Tamworth,England,2024,21.0,11.0,26.3689900676804,1285.0
+E07000199,Tamworth,Tamworth,England,2025,38.0,20.0,47.72,1870.0
+E07000200,Babergh,Babergh,England,2024,136.0,33.0,144.255756971478,1720.0
+E07000200,Babergh,Babergh,England,2025,134.0,29.0,142.13,2375.0
+E07000202,Ipswich,Ipswich,England,2024,125.0,28.0,89.7685407944157,1622.0
+E07000202,Ipswich,Ipswich,England,2025,168.0,34.0,120.65,2120.0
+E07000203,Mid Suffolk,Mid Suffolk,England,2024,103.0,8.0,97.4244015020384,2401.0
+E07000203,Mid Suffolk,Mid Suffolk,England,2025,135.0,20.0,127.69,3384.0
+E07000207,Elmbridge,Elmbridge,England,2024,110.0,43.0,78.5579614923156,5688.0
+E07000207,Elmbridge,Elmbridge,England,2025,152.0,61.0,108.55,6862.0
+E07000208,Epsom and Ewell,Epsom and Ewell,England,2024,27.0,7.0,33.2577847851793,2053.0
+E07000208,Epsom and Ewell,Epsom and Ewell,England,2025,73.0,7.0,89.92,2668.0
+E07000209,Guildford,Guildford,England,2024,126.0,22.0,86.4950951789282,4096.0
+E07000209,Guildford,Guildford,England,2025,146.0,36.0,100.22,5209.0
+E07000210,Mole Valley,Mole Valley,England,2024,129.0,20.0,146.976722988755,3350.0
+E07000210,Mole Valley,Mole Valley,England,2025,176.0,23.0,200.53,4187.0
+E07000211,Reigate and Banstead,Reigate and Banstead,England,2024,52.0,12.0,33.847776136016,4969.0
+E07000211,Reigate and Banstead,Reigate and Banstead,England,2025,91.0,13.0,59.23,6468.0
+E07000212,Runnymede,Runnymede,England,2024,91.0,14.0,102.796981609507,2107.0
+E07000212,Runnymede,Runnymede,England,2025,160.0,14.0,180.74,2775.0
+E07000213,Spelthorne,Spelthorne,England,2024,62.0,12.0,59.8738785719114,2089.0
+E07000213,Spelthorne,Spelthorne,England,2025,96.0,14.0,92.71,2721.0
+E07000214,Surrey Heath,Surrey Heath,England,2024,74.0,14.0,81.1074454442825,2582.0
+E07000214,Surrey Heath,Surrey Heath,England,2025,106.0,19.0,116.18,3404.0
+E07000215,Tandridge,Tandridge,England,2024,42.0,13.0,47.3468835604857,2419.0
+E07000215,Tandridge,Tandridge,England,2025,54.0,14.0,60.87,3062.0
+E07000216,Waverley,Waverley,England,2024,100.0,15.0,76.8858168733614,4020.0
+E07000216,Waverley,Waverley,England,2025,115.0,16.0,88.42,5079.0
+E07000217,Woking,Woking,England,2024,194.0,3.0,186.217951794508,2505.0
+E07000217,Woking,Woking,England,2025,172.0,5.0,165.1,3226.0
+E07000218,North Warwickshire,North Warwickshire,England,2024,64.0,22.0,97.0491007794256,1184.0
+E07000218,North Warwickshire,North Warwickshire,England,2025,112.0,21.0,169.84,1798.0
+E07000219,Nuneaton and Bedworth,Nuneaton and Bedworth,England,2024,37.0,18.0,27.3101025236011,1854.0
+E07000219,Nuneaton and Bedworth,Nuneaton and Bedworth,England,2025,51.0,26.0,37.64,2830.0
+E07000220,Rugby,Rugby,England,2024,138.0,70.0,118.5200453468,2417.0
+E07000220,Rugby,Rugby,England,2025,140.0,73.0,120.24,3595.0
+E07000221,Stratford-on-Avon,Stratford-on-Avon,England,2024,180.0,66.0,129.88606106088,4169.0
+E07000221,Stratford-on-Avon,Stratford-on-Avon,England,2025,196.0,69.0,141.43,5440.0
+E07000222,Warwick,Warwick,England,2024,167.0,29.0,110.480424456529,3524.0
+E07000222,Warwick,Warwick,England,2025,207.0,37.0,136.94,4894.0
+E07000223,Adur,Adur,England,2024,54.0,9.0,83.4776156319565,853.0
+E07000223,Adur,Adur,England,2025,72.0,18.0,111.3,1212.0
+E07000224,Arun,Arun,England,2024,125.0,18.0,75.1355445223183,2535.0
+E07000224,Arun,Arun,England,2025,231.0,23.0,138.85,3547.0
+E07000225,Chichester,Chichester,England,2024,93.0,13.0,73.7492367350499,2796.0
+E07000225,Chichester,Chichester,England,2025,133.0,20.0,105.47,3616.0
+E07000226,Crawley,Crawley,England,2024,138.0,52.0,115.472474876369,1669.0
+E07000226,Crawley,Crawley,England,2025,231.0,58.0,193.29,2310.0
+E07000227,Horsham,Horsham,England,2024,109.0,13.0,73.3039220960887,3817.0
+E07000227,Horsham,Horsham,England,2025,217.0,16.0,145.94,4869.0
+E07000228,Mid Sussex,Mid Sussex,England,2024,175.0,40.0,112.954237397534,3941.0
+E07000228,Mid Sussex,Mid Sussex,England,2025,236.0,43.0,152.33,5074.0
+E07000229,Worthing,Worthing,England,2024,140.0,11.0,124.950912141659,1422.0
+E07000229,Worthing,Worthing,England,2025,212.0,15.0,189.21,2017.0
+E07000234,Bromsgrove,Bromsgrove,England,2024,119.0,96.0,118.909628682202,2793.0
+E07000234,Bromsgrove,Bromsgrove,England,2025,135.0,102.0,134.9,3844.0
+E07000235,Malvern Hills,Malvern Hills,England,2024,27.0,8.0,33.3234597156398,1813.0
+E07000235,Malvern Hills,Malvern Hills,England,2025,69.0,7.0,85.16,2470.0
+E07000236,Redditch,Redditch,England,2024,27.0,9.0,30.9874672910067,3692.0
+E07000236,Redditch,Redditch,England,2025,29.0,8.0,33.28,4787.0
+E07000237,Worcester,Worcester,England,2024,71.0,37.0,68.190549366116,1495.0
+E07000237,Worcester,Worcester,England,2025,166.0,41.0,159.43,2111.0
+E07000238,Wychavon,Wychavon,England,2024,111.0,26.0,82.5057977047036,3081.0
+E07000238,Wychavon,Wychavon,England,2025,139.0,43.0,103.32,4207.0
+E07000239,Wyre Forest,Wyre Forest,England,2024,42.0,23.0,41.0444844030959,1524.0
+E07000239,Wyre Forest,Wyre Forest,England,2025,48.0,21.0,46.91,2249.0
+E07000240,St Albans,St Albans,England,2024,79.0,22.0,53.2495719812885,4616.0
+E07000240,St Albans,St Albans,England,2025,88.0,29.0,59.32,5948.0
+E07000241,Welwyn Hatfield,Welwyn Hatfield,England,2024,268.0,31.0,222.937619059503,2643.0
+E07000241,Welwyn Hatfield,Welwyn Hatfield,England,2025,310.0,29.0,257.88,3450.0
+E07000242,East Hertfordshire,East Hertfordshire,England,2024,110.0,16.0,72.5426187885383,3766.0
+E07000242,East Hertfordshire,East Hertfordshire,England,2025,150.0,16.0,98.92,4992.0
+E07000243,Stevenage,Stevenage,England,2024,94.0,14.0,104.750548826014,1127.0
+E07000243,Stevenage,Stevenage,England,2025,106.0,49.0,118.12,1638.0
+E07000244,East Suffolk,East Suffolk,England,2024,167.0,55.0,67.5894447142626,4029.0
+E07000244,East Suffolk,East Suffolk,England,2025,211.0,68.0,85.4,5677.0
+E07000245,West Suffolk,West Suffolk,England,2024,245.0,61.0,134.446956559914,2932.0
+E07000245,West Suffolk,West Suffolk,England,2025,267.0,65.0,146.52,4027.0
+E07000246,Somerset West and Taunton (abolished April 2023),,England,2024,,,,
+E07000246,Somerset West and Taunton (abolished April 2023),,England,2025,,,,
+E08000001,Bolton,Bolton,England,2024,92.0,37.0,30.7792159998394,3900.0
+E08000001,Bolton,Bolton,England,2025,129.0,71.0,43.16,5786.0
+E08000002,Bury,Bury,England,2024,55.0,28.0,28.262232408045,4339.0
+E08000002,Bury,Bury,England,2025,70.0,36.0,35.97,6877.0
+E08000003,Manchester,Manchester,England,2024,418.0,75.0,73.462730845208,6137.0
+E08000003,Manchester,Manchester,England,2025,549.0,130.0,96.49,8251.0
+E08000004,Oldham,Oldham,England,2024,118.0,61.0,48.3781035783397,2740.0
+E08000004,Oldham,Oldham,England,2025,117.0,66.0,47.97,4098.0
+E08000005,Rochdale,Rochdale,England,2024,87.0,46.0,38.3273419327553,2853.0
+E08000005,Rochdale,Rochdale,England,2025,104.0,67.0,45.82,4235.0
+E08000006,Salford,Salford,England,2024,163.0,28.0,58.6195983658438,3135.0
+E08000006,Salford,Salford,England,2025,171.0,27.0,61.5,4622.0
+E08000007,Stockport,Stockport,England,2024,146.0,110.0,49.1405453254215,145963.0
+E08000007,Stockport,Stockport,England,2025,196.0,128.0,65.97,143233.0
+E08000008,Tameside,Tameside,England,2024,49.0,23.0,21.0523602273655,2480.0
+E08000008,Tameside,Tameside,England,2025,54.0,31.0,23.2,3799.0
+E08000009,Trafford,Trafford,England,2024,216.0,129.0,91.408838726878,4815.0
+E08000009,Trafford,Trafford,England,2025,264.0,145.0,111.72,6502.0
+E08000010,Wigan,Wigan,England,2024,135.0,53.0,40.4058543593427,4258.0
+E08000010,Wigan,Wigan,England,2025,193.0,67.0,57.77,6732.0
+E08000011,Knowsley,Knowsley,England,2024,40.0,19.0,25.4610032908347,1934.0
+E08000011,Knowsley,Knowsley,England,2025,72.0,51.0,45.83,3319.0
+E08000012,Liverpool,Liverpool,England,2024,581.0,40.0,116.95553274151,4572.0
+E08000012,Liverpool,Liverpool,England,2025,572.0,54.0,115.14,7199.0
+E08000013,St. Helens,St. Helens,England,2024,45.0,23.0,24.3601403144082,2442.0
+E08000013,St. Helens,St. Helens,England,2025,89.0,51.0,48.18,3743.0
+E08000014,Sefton,Sefton,England,2024,63.0,29.0,22.4177748045561,3569.0
+E08000014,Sefton,Sefton,England,2025,112.0,58.0,39.85,5640.0
+E08000015,Wirral,Wirral,England,2024,119.0,18.0,36.904603151467,4358.0
+E08000015,Wirral,Wirral,England,2025,142.0,31.0,44.04,6588.0
+E08000016,Barnsley,Barnsley,England,2024,113.0,23.0,45.8451327074594,3442.0
+E08000016,Barnsley,Barnsley,England,2025,162.0,42.0,65.72,5263.0
+E08000017,Doncaster,Doncaster,England,2024,156.0,43.0,50.1564172885312,6637.0
+E08000017,Doncaster,Doncaster,England,2025,210.0,77.0,67.52,9395.0
+E08000018,Rotherham,Rotherham,England,2024,164.0,57.0,61.1133055590749,3646.0
+E08000018,Rotherham,Rotherham,England,2025,200.0,77.0,74.53,5832.0
+E08000019,Sheffield,Sheffield,England,2024,271.0,60.0,47.8593958060335,9368.0
+E08000019,Sheffield,Sheffield,England,2025,403.0,133.0,71.17,12392.0
+E08000021,Newcastle upon Tyne,Newcastle upon Tyne,England,2024,307.0,50.0,99.8162989937086,3502.0
+E08000021,Newcastle upon Tyne,Newcastle upon Tyne,England,2025,277.0,45.0,90.06,5017.0
+E08000022,North Tyneside,North Tyneside,England,2024,81.0,29.0,38.4821865483379,2832.0
+E08000022,North Tyneside,North Tyneside,England,2025,96.0,28.0,45.61,4188.0
+E08000023,South Tyneside,South Tyneside,England,2024,60.0,10.0,40.3586539043634,1698.0
+E08000023,South Tyneside,South Tyneside,England,2025,132.0,11.0,88.79,2432.0
+E08000024,Sunderland,Sunderland,England,2024,355.0,57.0,127.995269583276,3017.0
+E08000024,Sunderland,Sunderland,England,2025,315.0,78.0,113.57,4554.0
+E08000025,Birmingham,Birmingham,England,2024,624.0,197.0,53.9044905723292,11201.0
+E08000025,Birmingham,Birmingham,England,2025,1255.0,238.0,108.41,16123.0
+E08000026,Coventry,Coventry,England,2024,2429.0,75.0,683.070866141732,4776.0
+E08000026,Coventry,Coventry,England,2025,2544.0,92.0,715.41,6440.0
+E08000027,Dudley,Dudley,England,2024,183.0,79.0,56.3130637076152,4277.0
+E08000027,Dudley,Dudley,England,2025,246.0,105.0,75.7,6416.0
+E08000028,Sandwell,Sandwell,England,2024,114.0,49.0,33.1193166962029,3152.0
+E08000028,Sandwell,Sandwell,England,2025,138.0,75.0,40.09,4809.0
+E08000029,Solihull,Solihull,England,2024,356.0,82.0,163.544317753746,9566.0
+E08000029,Solihull,Solihull,England,2025,434.0,88.0,199.38,12515.0
+E08000030,Walsall,Walsall,England,2024,76.0,24.0,26.5636741755649,3080.0
+E08000030,Walsall,Walsall,England,2025,103.0,39.0,36.0,4751.0
+E08000031,Wolverhampton,Wolverhampton,England,2024,90.0,49.0,33.6258784760752,2854.0
+E08000031,Wolverhampton,Wolverhampton,England,2025,93.0,34.0,34.75,4288.0
+E08000032,Bradford,Bradford,England,2024,202.0,91.0,36.5515594125694,6764.0
+E08000032,Bradford,Bradford,England,2025,313.0,117.0,56.64,9727.0
+E08000033,Calderdale,Calderdale,England,2024,102.0,49.0,49.1095286929643,3081.0
+E08000033,Calderdale,Calderdale,England,2025,133.0,62.0,64.03,4378.0
+E08000034,Kirklees,Kirklees,England,2024,139.0,63.0,31.7646763088075,6346.0
+E08000034,Kirklees,Kirklees,England,2025,170.0,69.0,38.85,9347.0
+E08000035,Leeds,Leeds,England,2024,575.0,120.0,69.9102595433584,64705.0
+E08000035,Leeds,Leeds,England,2025,679.0,137.0,82.55,78698.0
+E08000036,Wakefield,Wakefield,England,2024,196.0,136.0,54.7900785231278,5189.0
+E08000036,Wakefield,Wakefield,England,2025,232.0,163.0,64.85,7688.0
+E08000037,Gateshead,Gateshead,England,2024,209.0,80.0,105.703968197773,2256.0
+E08000037,Gateshead,Gateshead,England,2025,290.0,101.0,146.67,3279.0
+E09000001,City of London,City of London,England,2024,83.0,7.0,765.188531391168,625.0
+E09000001,City of London,City of London,England,2025,95.0,7.0,875.82,1055.0
+E09000002,Barking and Dagenham,Barking and Dagenham,England,2024,126.0,19.0,57.2748099930906,3663.0
+E09000002,Barking and Dagenham,Barking and Dagenham,England,2025,165.0,19.0,75.0,5026.0
+E09000003,Barnet,Barnet,England,2024,472.0,80.0,121.305265213916,10796.0
+E09000003,Barnet,Barnet,England,2025,1036.0,90.0,266.25,13082.0
+E09000004,Bexley,Bexley,England,2024,186.0,34.0,75.0499324147114,4200.0
+E09000004,Bexley,Bexley,England,2025,220.0,51.0,88.77,5531.0
+E09000005,Brent,Brent,England,2024,1109.0,16.0,325.009304820043,7702.0
+E09000005,Brent,Brent,England,2025,1157.0,26.0,339.08,10116.0
+E09000006,Bromley,Bromley,England,2024,212.0,56.0,64.3246818659012,7545.0
+E09000006,Bromley,Bromley,England,2025,200.0,62.0,60.68,9353.0
+E09000007,Camden,Camden,England,2024,635.0,12.0,291.218946200166,4831.0
+E09000007,Camden,Camden,England,2025,656.0,11.0,300.85,5474.0
+E09000008,Croydon,Croydon,England,2024,385.0,69.0,98.1581953169617,6884.0
+E09000008,Croydon,Croydon,England,2025,439.0,65.0,111.93,8782.0
+E09000009,Ealing,Ealing,England,2024,700.0,55.0,189.221407969465,10009.0
+E09000009,Ealing,Ealing,England,2025,751.0,60.0,203.01,11595.0
+E09000010,Enfield,Enfield,England,2024,243.0,51.0,74.2610566462118,5165.0
+E09000010,Enfield,Enfield,England,2025,289.0,74.0,88.32,6802.0
+E09000011,Greenwich,Greenwich,England,2024,254.0,59.0,87.2612340250103,3741.0
+E09000011,Greenwich,Greenwich,England,2025,229.0,72.0,78.67,4834.0
+E09000012,Hackney,Hackney,England,2024,808.0,22.0,308.997250383378,2438.0
+E09000012,Hackney,Hackney,England,2025,1424.0,20.0,544.57,3058.0
+E09000013,Hammersmith and Fulham,Hammersmith and Fulham,England,2024,2671.0,58.0,1441.9287619171,8007.0
+E09000013,Hammersmith and Fulham,Hammersmith and Fulham,England,2025,2662.0,58.0,1437.07,9191.0
+E09000014,Haringey,Haringey,England,2024,292.0,34.0,111.530837130602,4014.0
+E09000014,Haringey,Haringey,England,2025,317.0,35.0,121.08,4971.0
+E09000015,Harrow,Harrow,England,2024,73.0,20.0,27.9495376840171,6331.0
+E09000015,Harrow,Harrow,England,2025,73.0,27.0,27.95,8062.0
+E09000016,Havering,Havering,England,2024,92.0,51.0,34.7559340090592,4682.0
+E09000016,Havering,Havering,England,2025,162.0,62.0,61.2,6579.0
+E09000017,Hillingdon,Hillingdon,England,2024,224.0,76.0,72.0996778045648,18627.0
+E09000017,Hillingdon,Hillingdon,England,2025,225.0,85.0,72.42,14020.0
+E09000018,Hounslow,Hounslow,England,2024,549.0,95.0,188.992316377957,5850.0
+E09000018,Hounslow,Hounslow,England,2025,608.0,100.0,209.3,7310.0
+E09000019,Islington,Islington,England,2024,570.0,28.0,258.65237574476,2770.0
+E09000019,Islington,Islington,England,2025,669.0,27.0,303.58,3202.0
+E09000020,Kensington and Chelsea,Kensington and Chelsea,England,2024,912.0,3.0,623.999343158586,4558.0
+E09000020,Kensington and Chelsea,Kensington and Chelsea,England,2025,921.0,1.0,630.16,4926.0
+E09000021,Kingston upon Thames,Kingston upon Thames,England,2024,374.0,21.0,222.219581466649,3976.0
+E09000021,Kingston upon Thames,Kingston upon Thames,England,2025,397.0,45.0,235.89,4948.0
+E09000022,Lambeth,Lambeth,England,2024,512.0,26.0,161.610040023736,3558.0
+E09000022,Lambeth,Lambeth,England,2025,668.0,37.0,210.85,4335.0
+E09000023,Lewisham,Lewisham,England,2024,228.0,42.0,76.3427790780605,3267.0
+E09000023,Lewisham,Lewisham,England,2025,258.0,51.0,86.39,4177.0
+E09000024,Merton,Merton,England,2024,792.0,17.0,368.871356114555,4558.0
+E09000024,Merton,Merton,England,2025,869.0,26.0,404.73,5625.0
+E09000025,Newham,Newham,England,2024,290.0,20.0,80.8599032469433,3947.0
+E09000025,Newham,Newham,England,2025,359.0,25.0,100.1,5376.0
+E09000026,Redbridge,Redbridge,England,2024,328.0,31.0,105.496428238306,5985.0
+E09000026,Redbridge,Redbridge,England,2025,372.0,39.0,119.65,7906.0
+E09000027,Richmond upon Thames,Richmond upon Thames,England,2024,1183.0,18.0,606.996623805761,5813.0
+E09000027,Richmond upon Thames,Richmond upon Thames,England,2025,1213.0,24.0,622.39,6744.0
+E09000028,Southwark,Southwark,England,2024,1821.0,27.0,583.81664117879,3557.0
+E09000028,Southwark,Southwark,England,2025,1854.0,30.0,594.4,4417.0
+E09000029,Sutton,Sutton,England,2024,220.0,34.0,104.735471523853,4032.0
+E09000029,Sutton,Sutton,England,2025,206.0,47.0,98.07,5108.0
+E09000030,Tower Hamlets,Tower Hamlets,England,2024,386.0,27.0,118.48159391508,3648.0
+E09000030,Tower Hamlets,Tower Hamlets,England,2025,2251.0,33.0,690.94,4758.0
+E09000031,Waltham Forest,Waltham Forest,England,2024,763.0,23.0,276.562505663551,3234.0
+E09000031,Waltham Forest,Waltham Forest,England,2025,1426.0,42.0,516.88,4459.0
+E09000032,Wandsworth,Wandsworth,England,2024,1661.0,37.0,504.809518744207,5649.0
+E09000032,Wandsworth,Wandsworth,England,2025,1714.0,40.0,520.92,6707.0
+E09000033,Westminster,Westminster,England,2024,2755.0,70.0,1303.43245097343,27685.0
+E09000033,Westminster,Westminster,England,2025,2783.0,71.0,1316.68,42515.0
+N09000001,Antrim and Newtownabbey,Antrim and Newtownabbey,Northern Ireland,2024,50.0,15.0,34.2118947915811,3325.0
+N09000001,Antrim and Newtownabbey,Antrim and Newtownabbey,Northern Ireland,2025,64.0,24.0,43.79,4619.0
+N09000002,"Armagh City, Banbridge and Craigavon","Armagh City, Banbridge and Craigavon",Northern Ireland,2024,50.0,7.0,22.6993113028951,2095.0
+N09000002,"Armagh City, Banbridge and Craigavon","Armagh City, Banbridge and Craigavon",Northern Ireland,2025,69.0,21.0,31.33,2934.0
+N09000003,Belfast,Belfast,Northern Ireland,2024,193.0,42.0,55.4589732906136,9047.0
+N09000003,Belfast,Belfast,Northern Ireland,2025,182.0,36.0,52.3,12756.0
+N09000004,Causeway Coast and Glens,Causeway Coast and Glens,Northern Ireland,2024,60.0,16.0,42.4580373064621,1128.0
+N09000004,Causeway Coast and Glens,Causeway Coast and Glens,Northern Ireland,2025,61.0,15.0,43.17,1591.0
+N09000005,Derry City and Strabane,Derry City and Strabane,Northern Ireland,2024,37.0,6.0,24.5299530616033,1061.0
+N09000005,Derry City and Strabane,Derry City and Strabane,Northern Ireland,2025,31.0,8.0,20.55,1606.0
+N09000006,Fermanagh and Omagh,Fermanagh and Omagh,Northern Ireland,2024,60.0,8.0,51.2846812657059,681.0
+N09000006,Fermanagh and Omagh,Fermanagh and Omagh,Northern Ireland,2025,62.0,8.0,52.99,987.0
+N09000007,Lisburn and Castlereagh,Lisburn and Castlereagh,Northern Ireland,2024,38.0,8.0,25.347697028316,3362.0
+N09000007,Lisburn and Castlereagh,Lisburn and Castlereagh,Northern Ireland,2025,62.0,21.0,41.36,4359.0
+N09000008,Mid and East Antrim,Mid and East Antrim,Northern Ireland,2024,36.0,13.0,25.8620689655172,1375.0
+N09000008,Mid and East Antrim,Mid and East Antrim,Northern Ireland,2025,51.0,19.0,36.64,2016.0
+N09000009,Mid Ulster,Mid Ulster,Northern Ireland,2024,36.0,9.0,23.8409017158827,1090.0
+N09000009,Mid Ulster,Mid Ulster,Northern Ireland,2025,51.0,20.0,33.77,1505.0
+N09000010,"Newry, Mourne and Down","Newry, Mourne and Down",Northern Ireland,2024,46.0,13.0,25.1869859938456,1534.0
+N09000010,"Newry, Mourne and Down","Newry, Mourne and Down",Northern Ireland,2025,58.0,12.0,31.76,2297.0
+N09000011,Ards and North Down,Ards and North Down,Northern Ireland,2024,33.0,16.0,20.0946274273397,2307.0
+N09000011,Ards and North Down,Ards and North Down,Northern Ireland,2025,47.0,23.0,28.62,3283.0
+S12000005,Clackmannanshire,Clackmannanshire,Scotland,2024,46.0,6.0,88.8888888888889,708.0
+S12000005,Clackmannanshire,Clackmannanshire,Scotland,2025,53.0,5.0,102.42,1039.0
+S12000006,Dumfries & Galloway,Dumfries and Galloway,Scotland,2024,358.0,97.0,245.592371544213,1725.0
+S12000006,Dumfries & Galloway,Dumfries and Galloway,Scotland,2025,425.0,98.0,291.56,2466.0
+S12000008,East Ayrshire,East Ayrshire,Scotland,2024,137.0,21.0,113.796826978985,1583.0
+S12000008,East Ayrshire,East Ayrshire,Scotland,2025,159.0,37.0,132.07,2461.0
+S12000010,East Lothian,East Lothian,Scotland,2024,276.0,44.0,245.442418852823,2221.0
+S12000010,East Lothian,East Lothian,Scotland,2025,437.0,37.0,388.62,3089.0
+S12000011,East Renfrewshire,East Renfrewshire,Scotland,2024,45.0,22.0,46.315356113627,2323.0
+S12000011,East Renfrewshire,East Renfrewshire,Scotland,2025,50.0,19.0,51.46,3162.0
+S12000013,Na h-Eileanan Siar,Na h-Eileanan Siar,Scotland,2024,61.0,15.0,233.53751914242,226.0
+S12000013,Na h-Eileanan Siar,Na h-Eileanan Siar,Scotland,2025,58.0,19.0,222.05,315.0
+S12000014,Falkirk,Falkirk,Scotland,2024,126.0,24.0,79.520353423793,2548.0
+S12000014,Falkirk,Falkirk,Scotland,2025,146.0,31.0,92.14,3774.0
+S12000017,Highland,Highland,Scotland,2024,426.0,125.0,180.730558737432,3190.0
+S12000017,Highland,Highland,Scotland,2025,457.0,133.0,193.88,4489.0
+S12000018,Inverclyde,Inverclyde,Scotland,2024,90.0,31.0,114.883839673219,862.0
+S12000018,Inverclyde,Inverclyde,Scotland,2025,118.0,55.0,150.63,1268.0
+S12000019,Midlothian,Midlothian,Scotland,2024,99.0,21.0,102.030299907245,1769.0
+S12000019,Midlothian,Midlothian,Scotland,2025,138.0,27.0,142.22,2497.0
+S12000020,Moray,Moray,Scotland,2024,81.0,16.0,85.9142978362325,1326.0
+S12000020,Moray,Moray,Scotland,2025,81.0,15.0,85.91,1858.0
+S12000021,North Ayrshire,North Ayrshire,Scotland,2024,127.0,33.0,95.1382126001948,1677.0
+S12000021,North Ayrshire,North Ayrshire,Scotland,2025,161.0,46.0,120.61,2559.0
+S12000023,Orkney Islands,Orkney Islands,Scotland,2024,56.0,11.0,254.314259763851,532.0
+S12000023,Orkney Islands,Orkney Islands,Scotland,2025,44.0,11.0,199.82,639.0
+S12000026,Scottish Borders,Scottish Borders,Scotland,2024,102.0,33.0,87.3138161273754,1854.0
+S12000026,Scottish Borders,Scottish Borders,Scotland,2025,156.0,36.0,133.54,2505.0
+S12000027,Shetland Islands,Shetland Islands,Scotland,2024,38.0,6.0,165.073848827107,269.0
+S12000027,Shetland Islands,Shetland Islands,Scotland,2025,38.0,9.0,165.07,345.0
+S12000028,South Ayrshire,South Ayrshire,Scotland,2024,108.0,25.0,96.8088920760129,1746.0
+S12000028,South Ayrshire,South Ayrshire,Scotland,2025,162.0,40.0,145.21,2593.0
+S12000029,South Lanarkshire,South Lanarkshire,Scotland,2024,326.0,131.0,99.5632654307791,5680.0
+S12000029,South Lanarkshire,South Lanarkshire,Scotland,2025,360.0,137.0,109.95,8432.0
+S12000030,Stirling,Stirling,Scotland,2024,219.0,40.0,236.679995677078,12977.0
+S12000030,Stirling,Stirling,Scotland,2025,245.0,57.0,264.78,15566.0
+S12000033,Aberdeen City,Aberdeen City,Scotland,2024,229.0,69.0,102.145501583478,3326.0
+S12000033,Aberdeen City,Aberdeen City,Scotland,2025,280.0,96.0,124.89,4441.0
+S12000034,Aberdeenshire,Aberdeenshire,Scotland,2024,205.0,49.0,77.7251184834123,5089.0
+S12000034,Aberdeenshire,Aberdeenshire,Scotland,2025,232.0,53.0,87.96,6906.0
+S12000035,Argyll & Bute,Argyll and Bute,Scotland,2024,143.0,31.0,162.647861692448,1156.0
+S12000035,Argyll & Bute,Argyll and Bute,Scotland,2025,188.0,35.0,213.83,1603.0
+S12000036,City of Edinburgh,City of Edinburgh,Scotland,2024,525.0,92.0,101.943727062661,8173.0
+S12000036,City of Edinburgh,City of Edinburgh,Scotland,2025,702.0,137.0,136.31,10647.0
+S12000038,Renfrewshire,Renfrewshire,Scotland,2024,165.0,46.0,89.5085168709992,16211.0
+S12000038,Renfrewshire,Renfrewshire,Scotland,2025,242.0,87.0,131.28,22096.0
+S12000039,West Dunbartonshire,West Dunbartonshire,Scotland,2024,72.0,29.0,81.567916619463,987.0
+S12000039,West Dunbartonshire,West Dunbartonshire,Scotland,2025,119.0,36.0,134.81,1477.0
+S12000040,West Lothian,West Lothian,Scotland,2024,102.0,39.0,56.1303103675985,3379.0
+S12000040,West Lothian,West Lothian,Scotland,2025,116.0,51.0,63.83,5024.0
+S12000041,Angus,Angus,Scotland,2024,103.0,36.0,89.8308041165184,1733.0
+S12000041,Angus,Angus,Scotland,2025,112.0,39.0,97.68,2432.0
+S12000042,Dundee City,Dundee City,Scotland,2024,243.0,80.0,163.801820020222,1940.0
+S12000042,Dundee City,Dundee City,Scotland,2025,323.0,103.0,217.73,2658.0
+S12000045,East Dunbartonshire,East Dunbartonshire,Scotland,2024,40.0,9.0,36.7039823820885,2390.0
+S12000045,East Dunbartonshire,East Dunbartonshire,Scotland,2025,55.0,23.0,50.47,3337.0
+S12000047,Fife,Fife,Scotland,2024,242.0,58.0,65.1693865460225,5591.0
+S12000047,Fife,Fife,Scotland,2025,272.0,77.0,73.25,8136.0
+S12000048,Perth & Kinross,Perth and Kinross,Scotland,2024,252.0,84.0,166.754896770778,3107.0
+S12000048,Perth & Kinross,Perth and Kinross,Scotland,2025,305.0,87.0,201.83,4194.0
+S12000049,Glasgow City,Glasgow City,Scotland,2024,688.0,108.0,110.465302976783,7018.0
+S12000049,Glasgow City,Glasgow City,Scotland,2025,822.0,240.0,131.98,9827.0
+S12000050,North Lanarkshire,North Lanarkshire,Scotland,2024,276.0,125.0,80.9550347578682,4599.0
+S12000050,North Lanarkshire,North Lanarkshire,Scotland,2025,299.0,141.0,87.7,7183.0
+W06000001,Isle of Anglesey,Isle of Anglesey,Wales,2024,93.0,10.0,134.686961433185,844.0
+W06000001,Isle of Anglesey,Isle of Anglesey,Wales,2025,108.0,23.0,156.41,1134.0
+W06000002,Gwynedd,Gwynedd,Wales,2024,192.0,21.0,163.277801872592,1104.0
+W06000002,Gwynedd,Gwynedd,Wales,2025,351.0,29.0,298.49,1617.0
+W06000003,Conwy,Conwy,Wales,2024,129.0,5.0,112.870767346225,1516.0
+W06000003,Conwy,Conwy,Wales,2025,127.0,7.0,111.12,2066.0
+W06000004,Denbighshire,Denbighshire,Wales,2024,122.0,42.0,126.348930176681,1300.0
+W06000004,Denbighshire,Denbighshire,Wales,2025,114.0,35.0,118.06,1915.0
+W06000005,Flintshire,Flintshire,Wales,2024,124.0,43.0,79.8356929931303,1989.0
+W06000005,Flintshire,Flintshire,Wales,2025,119.0,41.0,76.62,3113.0
+W06000006,Wrexham,Wrexham,Wales,2024,82.0,11.0,60.5639836329527,1543.0
+W06000006,Wrexham,Wrexham,Wales,2025,119.0,29.0,87.89,2299.0
+W06000008,Ceredigion,Ceredigion,Wales,2024,136.0,26.0,189.917609272448,860.0
+W06000008,Ceredigion,Ceredigion,Wales,2025,179.0,37.0,249.97,1161.0
+W06000009,Pembrokeshire,Pembrokeshire,Wales,2024,234.0,40.0,188.152805808615,1501.0
+W06000009,Pembrokeshire,Pembrokeshire,Wales,2025,276.0,40.0,221.92,2084.0
+W06000010,Carmarthenshire,Carmarthenshire,Wales,2024,194.0,77.0,102.581999502953,2298.0
+W06000010,Carmarthenshire,Carmarthenshire,Wales,2025,255.0,98.0,134.84,3390.0
+W06000011,Swansea,Swansea,Wales,2024,208.0,47.0,86.2061819779345,4653.0
+W06000011,Swansea,Swansea,Wales,2025,247.0,79.0,102.37,6639.0
+W06000012,Neath Port Talbot,Neath Port Talbot,Wales,2024,38.0,12.0,26.7308206361935,1416.0
+W06000012,Neath Port Talbot,Neath Port Talbot,Wales,2025,51.0,11.0,35.88,2289.0
+W06000013,Bridgend,Bridgend,Wales,2024,160.0,28.0,109.487053155964,3281.0
+W06000013,Bridgend,Bridgend,Wales,2025,166.0,48.0,113.59,4542.0
+W06000014,The Vale of Glamorgan,Vale of Glamorgan,Wales,2024,160.0,22.0,119.857369730021,2334.0
+W06000014,The Vale of Glamorgan,Vale of Glamorgan,Wales,2025,179.0,29.0,134.09,3293.0
+W06000015,Cardiff,Cardiff,Wales,2024,223.0,82.0,59.9318980136473,4465.0
+W06000015,Cardiff,Cardiff,Wales,2025,251.0,77.0,67.46,6433.0
+W06000016,Rhondda Cynon Taf,Rhondda Cynon Taf,Wales,2024,195.0,16.0,81.5838137713478,2180.0
+W06000016,Rhondda Cynon Taf,Rhondda Cynon Taf,Wales,2025,239.0,37.0,99.99,3464.0
+W06000018,Caerphilly,Caerphilly,Wales,2024,88.0,14.0,49.9630954408675,1753.0
+W06000018,Caerphilly,Caerphilly,Wales,2025,110.0,16.0,62.45,2728.0
+W06000019,Blaenau Gwent,Blaenau Gwent,Wales,2024,89.0,8.0,132.808069955532,449.0
+W06000019,Blaenau Gwent,Blaenau Gwent,Wales,2025,92.0,13.0,137.28,727.0
+W06000020,Torfaen,Torfaen,Wales,2024,68.0,6.0,73.2285160456601,1027.0
+W06000020,Torfaen,Torfaen,Wales,2025,105.0,17.0,113.07,1584.0
+W06000021,Monmouthshire,Monmouthshire,Wales,2024,127.0,19.0,135.27043435656,1895.0
+W06000021,Monmouthshire,Monmouthshire,Wales,2025,171.0,33.0,182.14,2706.0
+W06000022,Newport,Newport,Wales,2024,175.0,54.0,108.355107550184,2129.0
+W06000022,Newport,Newport,Wales,2025,291.0,65.0,180.18,3189.0
+W06000023,Powys,Powys,Wales,2024,149.0,28.0,111.284552359755,1765.0
+W06000023,Powys,Powys,Wales,2025,205.0,28.0,153.11,2410.0
+W06000024,Merthyr Tydfil,Merthyr Tydfil,Wales,2024,47.0,7.0,79.8193026849855,439.0
+W06000024,Merthyr Tydfil,Merthyr Tydfil,Wales,2025,58.0,6.0,98.5,728.0

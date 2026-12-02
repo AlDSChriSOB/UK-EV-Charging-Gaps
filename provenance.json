@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6b044585129747e2b52cc245/evci9001_2026-10_EV_charging_devices_UK.ods",
+      "raw_sha256": "59ab15fc77b3aadecf1cc63d15cfb373f709f9c644887682ec3caa4881044a74",
+      "bytes": 840047
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6aad561b086ce7c57b818707/veh0142.ods",
+      "raw_sha256": "a4ff4d7bead31bd99a0583426f0f886a52ecb404a8294072035ef83130c385b2",
+      "bytes": 7456034
+    }
+  ],
+  "method": "EVCI9001 tabs 1a/1b/2a; VEH0142 Cars, Total fuel, Total keepership. October versus the immediately preceding September Q3 finals. Exact lower-tier code join."
+}
